@@ -1,0 +1,394 @@
+VBAT                                                 GND             GND                                                      5V0
+                       GND                 GND                                 GND GND                                                     3V3
+
+          5V0                                              GND
+                                 GND
+                                                                                        GND
+
+                                                                                                                         GND
+
+                                                                                                                    3V3                         GND
+                                                                     3V3
+                                      GND
+                                                                                     GND
+                                                                GND
+                                                                                                              PWM2_GPIO05               3V3                                             SDA_GPIO13
+                                                                                                              GPIO07
+                                                                                                              LOGRX_GPIO04                                                              SCL_GPIO14
+                                                                                                              LOGTX_GPIO03
+                                                                                                                                                                                        INTN_GPIO11
+
+                                                         GND                                     GND                                                                                    LOGRX_GPIO04                                                                                                                                                                                     3V3
+                                                                                                                                                                                        UARTRX_GPIO01                                                                                                                                                                                                     TRIG_GPIO07
+                                                                                                                                                                                                                                                                                                                                                                                                          ECHO_GPIO08
+                                                   U3   44                                                                                                                                                                                                                                                                                                                                                                   GND
+                                                           43                                                                                                                                                                                                                                                                                                                      GND                                             PH2.0_1X4PIN
+                                                              42                                                                                                                                                                                                                                                                                                                                          3V3
+                                                                  41
+                                                                     40
+                                                                        39
+                                                                            38
+                                                                               37
+                                                                                   36
+                                                                                      35
+                                                                                         34
+
+                          GND   1                        NC19                                             33  GND
+                       WL_ANT   2                           NC18                                          32
+                                3                              NC17                                       31
+                                4                                  NC16                                   30
+                                5                                     GPIO05                              29
+                                6                                        GPIO07                           28
+                                7                                            GPIO04                       27
+                                8                                               GPIO03                    26
+                                9                                                   GND6                  25
+                               10                                                      NC15               24
+                               11                                                         NC14            23
+
+                                                   GND                                             GND5
+                                                                                                    NC13
+                                                   RF_WB_RFO_2G                                    GND4                                                                 LESD8D5.0CAT5G
+                                                                                                    NC12
+                                                   GND2                                             NC11
+                                                                                                    NC10
+                                                   NC
+                                                                                                     NC9
+          PWM3_GPIO06                              NC1                                               NC8
+          ECHO_GPIO08                                                                            GPIO01
+                                                   GPIO06     WF-H861-SSA1                       GPIO00                                           POWER_ON-C                                         POWER_ON-C
+3V3                                                GPIO08                                            NC6                                WL_ANT
+
+                                                   NC3                                                                       GPIO01                                                     GND
+                                                                                                                             GPIO00
+                                                   VBAT                                                                                                                                                                            MAX809S
+                                                                                                                                                                                                                                                   GND
+                                                   NC4                                                                                                                  4.5*4.5*5
+
+                                                   NC5   POW_EN
+                                                            GPIO02
+                                                               GPIO09                                                                                                                     PCB_ANT                                                                                                                                                                                                              GND
+                                                                   GPIO10                                                                                                                                                                                                                                                                                                                                         5V0
+                                                                      GPIO11                                                                                                                ANT1
+                                                                         GPIO12                                                                                                          WIFI2.4G_ANT                                                                                                                                                                                                      SERVO_GPIO02
+                                                                             GPIO13                                                                                                                                                                                                                                                                                                                                             XH2.54_1X3PIN*
+                                                                                GPIO14                                                                                                  1
+                                                                                    GND3                                                                                                                                                                                                                                                                                                   GND
+                                                                                       NC2
+                                                                                          VDDIO
+
+                GND                                     12
+                                                           13
+POWER_ON-C                                                    14
+SERVO_GPIO02                                                      15
+PWM0_GPIO09                                                          16
+PWM1_GPIO10                                                             17
+INTN_GPIO11                                                                 18
+GPIO12                                                                         19
+SDA_GPIO13                                                                         20
+SCL_GPIO14                                                                            21
+                                                                                         22
+
+                                                                                                                        3V3                                                                                                                                                                                                                                                   GND
+                                                                                                 GND
+                                                                                                                                                                                             2GND
+                                                                                                                                                                                                                                                                       IR_RIN_IO
+                                                                                                                                                     GND                GND
+
+                                                                                                                                                                                                                                                                                                                                                                         3V3
+                                                                                                              3V3
+
+                                                                                                                   GND                                                                                           RP2                                                                              GND                                                                                                                  IR_R
+                                                                                                                                                                                                       10Kohm/10%                                                                              LMV393TP-SR
+                                         RP1                                                                                                         IR_L                                                                                                                         GND
+                               10Kohm/10%                                                                                                                                                                                     GND
+                                                                         IR_LIN_IO                            LMV393TP-SR
+                                                      GND
+
+                                                                                                      GND
+
+                                                                 IR_LIN                                                                 IR_LIN_IO                                                      IR_RIN                                                                                                                                                                 IR_RIN_IO
+                                                                 3V3                                                                    IR_LIN                                                         3V3                                                                                                                                                                    IR_RIN
+                                                                 GND                                                                    PWM3_GPIO12                                                    GND                                                                                                                                                                    TRIG_GPIO07
+
+                                                                                                                                                                                                                                   2.54_1X3PIN*                                                                                                                                            2.54_1X3PIN
+
+                                                                                                              2.54_1X3PIN*                           2.54_1X3PIN
+
+                                              3V3                                                                                  3V3  UARTRX_GPIO01
+                       INT_NFC                                                                                               GND        UARTTX_GPIO00
+                       CS_NFC
+                       SDA_GPIO13                                                                                                                        XH2.54_1X4PIN
+
+                       SCL_GPIO14                                                                                                             GND
+
+PH2.0_1X6PIN
+
+NFC                    GND                                 NFC
+                                                                                                                       3V3     3V3_ENCODER                                                                   5V_MOTOR
+                                                                                                                          5V0     5V_MOTOR
+            3V3                                                   INTN_GPIO11                                                                                                        MOTOR_R_OA                            U7      GND_1 8           GND
+            GND                                                   SDA_GPIO13                                                                                                         MOTOR_R_OB                            L9110S         IB 7
+            3V3                                                   SCL_GPIO14                                                                                                    GND                                                       IA 6            MOTOR_R_IB
+                                                                                                                                                                                C1B                                    1 OA                               MOTOR_R_IA
+                      IR_L                                        OUT0R_RED                                                                                                     C1A                                    2 VCC_0     GND_0 5
+                      IR_R                                        OUT1R_GREEN                                                                                         3V3_ENCODER                                      3 VCC_1
+                      FUNC0_KEY                                   OUT2R_BLUE                                                                                                                                           4 OB
+                      FUNC1_KEY                                   OUT3L_RED
+   INT_RTC            FUNC2_KEY                                   OUT4L_GREEN
+   INT_NFC                                                        OUT5L_BLUE
+INT_CW2015                             IN0                        CS_NFC
+                                       IN1                        OUT7_EXTIO
+                                       IN2
+                                                                            GND
+                                   3V3
+
+                                                     I2C0100101b                 3V3
+                       3V3
+                                                                                                                                                       C1A_MCU                                    C1B_MCU                                   C2A_MCU                                 C2B_MCU
+                                                                                                                                                              GPIO07                                 GPIO01                                 GPIO00                                  GPIO12
+                                                                                                                                                                                                                               UARTTX_GPIO00                           PWM3_GPIO12
+                                                                                                                                                 TRIG_GPIO07                            UARTRX_GPIO01
+                                                                                                                                                                                                             2.54_1X3PIN                             2.54_1X3PIN
+                                                                                                                               2.54_1X3PIN                            2.54_1X3PIN
+
+                                                                  FUNC1_KEY                                       GND
+                                                                                       4.5*4.5*5
+            FUNC0_KEY                                   GND                      LESD8D5.0CAT5G
+
+                             4.5*4.5*5
+                       LESD8D5.0CAT5G
+
+                                                                                                                                                                                                                                   PWM0_GPIO09                        MOTOR_R_IB
+
+                                                                                                                               C1A                                    C1A_MCU
+
+                                                                                                                                                                                                                                   PWM1_GPIO10                        MOTOR_R_IA
+
+                                                                                                                               C1B                                    C1B_MCU
+
+                                                                                                                                                                                                                                   PWM2_GPIO05                        MOTOR_L_IB
+
+                                                                                                                               C2A                                    C2A_MCU                                                      PWM3_GPIO06                        MOTOR_L_IA
+
+                                                                                                                               C2B                                    C2B_MCU                                                                                     KF1027B-04P-G00-DFT-01B
+
+                       3V3                                                                                                                                                                                                                           ONOFF
+
+                                                                                                                                                                                                             5V_MOTOR
+
+            FUNC2_KEY                                   GND                                                                                                                                                      U8
+                             4.5*4.5*5                                                                                                                                                                           L9110S
+                       LESD8D5.0CAT5G                             5V0                     5V0_OUT
+                                                                                                                                                                                                             1 OA
+                                                                                                                                                                                     MOTOR_L_OA              2 VCC_0     GND_1 8      GND
+                                                                                                                                                                                     MOTOR_L_OB              3 VCC_1            IB 7
+                                                                       PTC/0.75A/6V/0805                                                                                                                     4 OB               IA 6
+
+                                                                  3V3                                                                                 GND                                                                GND_0 5                          MOTOR_L_IB
+                                                                                                          3V3_OUT                                     C2A                                                                                                 MOTOR_L_IA
+                                                                                                                                                      C2B
+                                                                               PTC/0.75A/6V/0805                                            3V3_ENCODER
+
+5V0_OUT                                     5V0_OUT
+SERVO_GPIO02                                IN0
+PWM2_GPIO05                                 IN1
+PWM3_GPIO06                                 IN2
+GPIO07                                      GND
+ECHO_GPIO08                                 OUT0R_RED
+PWM0_GPIO09                                 OUT1R_GREEN
+PWM1_GPIO10                                 OUT2R_BLUE
+INTN_GPIO11                                 OUT3L_RED
+GPIO12                                      OUT4L_GREEN
+GND                                         OUT5L_BLUE
+SDA_GPIO13                                  CS_NFC
+SCL_GPIO14                                  OUT7_EXTIO
+3V3_OUT                                     IR_L
+3V3_OUT                                     IR_R
+
+                           2.54mm/2X15P
+                                         U11                                                                                                                                                                                                                                                                                                                                                                                                        VBAT
+                                         SGM41523
+      VBUS                                           GND 13            GND                                                    VBAT_CHAR                                                              VBAT
+                                     1 VBUS        SW_0 12          TEMP_BAT                                               GND
+                                     2 CE          SW_1 11                                                                                                                 REGN                                            CHAR_STA      SCL_GPIO14
+                                     3 CV           BTST 10                                                                             GND                                                                                      GND     SDA_GPIO13
+                                     4 CC          REGN 9
+                                     5 NC                                                                                                                                                                                                INT_CW2015
+                                     6 STAT            TS 8                   REGN                     GND
+                                                     BAT 7                                                                                                                             LESD8D5.0CAT5GGND
+
+                           CHAR_STA                                                                                                                                                                                                                                                                                                                                                         LESD8D5.0CAT5G
+                                                                                                                                                                                                                                                                                                                                                                                                                                    LESD8D5.0CAT5G
+             GNDGNDGNDGND                                                                                                                                                                LED2:                                                                                 GND
+      REGN                                                                                                                                                                               -                                                              I2C1100010b
+VBAT_P0                                                                                                                                                                                  -/
+                                                                                                                                                    VBAT_CHAR
+                                                                                                                                                                                         VBAT_RTC
+
+                                     TEMP_BAT  10kohm/0603
+                                                               GND
+
+                                                                                                                                                                                                                           VBAT_P_CONN0              +  -                                                                                                                                                                                                 VBAT_N_CONN0
+                                                                                                                                                                                                                           VBAT_N_CONN1                                                                                                                                                                                                                   VBAT_P_CONN1
+                                                                                                                                                                                                                                                     -  +
+
+                                                                    VBAT_N_CONN0                                 VBAT_P1                                                   VBAT_N_CONN1
+
+                                       U10                                RST0                         WST2304                                        U12                                      RST1        WST2304
+                                     DW01          GND                                                 20V/6.3A                                     DW01                   GND                             20V/6.3A
+
+                           6 VSS     OD 1                                                                                                    6 VSS  OD 1                                   VBAT_P1                         VBAT_P_CONN0                                                                                                                                                                                                             VBAT_P_CONN1
+                           5 VDD     CS 2                                                                                                    5 VDD  CS 2
+                           4 NC      OC 3                                                                                                    4 NC   OC 3                                                                                                                                                                                                                                                                                            VBAT_N_CONN1
+                                                                                                                                                                                                                                                                                                                                                                                                                                                          VBAT_CHAR
+RST0                                                                                          VBAT_P0            WST2304                                                                                         WST2304
+                                                                                                                 20V/6.3A                                                                                        20V/6.3A
+                                                                                                                                                                                                                           VBAT_N_CONN0
+                                                                                                                 RST1                                                                                      GND
+                           MAX809S                                                                     GND
+
+                                                                                                                           MAX809S
+
+                                     VBAT_N_CONN0                                                                                            VBAT_N_CONN1                                                                  VBAT_P0       PTC/2A/6V/1206
+                                                                                VBAT_P_CONN0                                                                 VBAT_P_CONN1                                                  VBAT_P1       PTC/2A/6V/1206*
+
+                                                                                                       VBAT_N_CONN1
+
+      VBAT_N_CONN0
+
+                                               FS3415K                                                                                       FS3415K
+                                               20V/5.6A                                                                                      20V/5.6A
+
+                                                                   VBAT_P0                                                                                       VBAT_P1
+                                                                                                               VBUS
+
+                                                         PTC/0.75A/6V/0805                                                       3V3
+                                                                                                                                                                                                 3V3
+
+DP                                                   DN                     USB_DN
+
+DN                                                   DP                     USB_DP
+
+                                                     LESD8D5.0CAT5G                                                  SCL_GPIO14                                                                                                                                                                                                                                                      GND
+                                                                  LESD8D5.0CAT5G                                     SDA_GPIO13                                                                                                                                                                                                                                                                          3V3
+                                                                                LESD8D5.0CAT5G
+                                                                                                                                                                                                                                                                                                                                                               INT_RTCRTC_BACKUP
+
+      TYPEC-304YSSW-ACP16                                                                                                             INS5699S
+GND
+                                                         GND
+
+                                                                            GND                                                  GND                                                                                                                                                                                                                                    GND
+                                                                                                          3V3
+                                                                                                                                      I2C0110010b
+                                                                                         GND
+                                                GND                                                                                             RTC_BACKUP                                                                                                                                                                                                                           VBAT_RTC
+                                                TXD
+LOGRX_GPIO04                                    RXD                                                                                                                                                                                                                                                                                                                     LMBR0530T1G
+LOGTX_GPIO03                              3V3
+                                             USB_DP                                                                                                GND
+                                     GND     USB_DN
+                                                              3V3                                             3V3
+
+                         3V3                                                                                         LED_GREEN/2835                  3V3
+                                                                                                              MMBT4401
+                                                                                                 GND                                                 GND     1N4148WS
+
+                                                                                                                                                                       MLT-8530
+
+                              LED_RED/2835                         LED_YELLOW/2835
+
+                                                                                    PWM1_GPIO10
+
+                                            PWM2_GPIO05
+
+PWM0_GPIO09                                                   MMBT4401
+
+                         MMBT4401                                                                                                       PWM3_GPIO12
+
+                                                              GND                                                                                                         MMBT4401
+                                                                                                                                                             GND
+                         GND
+
+             3V3  GND
+
+                                                                        3V3                                                       GND
+                                                                                                                            SCL_GPIO14
+             SCL_GPIO14                                                                                                     SDA_GPIO13                  3V3
+             SDA_GPIO13                                                                                                                 GND
+                                                                                                 I2C0111100b
+
+                         LSM6DSMTR
+
+                                                         GND       GND
+
+                              I2C1101010b
+                                                     5V0                                                    5V0
+             GND                                                       GND
+
+OUT0R_RED    MMBT4401                                     OUT3L_RED    MMBT4401                                  1
+OUT1R_GREEN  GND                                          OUT4L_GREEN  GND                                       2
+                                                                                                                 3
+             MMBT4401                                                  MMBT4401                                  4
+             GND                                                       GND
+
+OUT2R_BLUE
+
+             MMBT4401                                     OUT5L_BLUE
+             GND
+                                                                       MMBT4401
+                                                                       GND
+                       NFC_IRQ            3V3_NFC
+                       NFC_CSN         GND_NFC
+                       GPIO13_NFC_SDA
+                       GPIO14_NFC_SCL
+
+   PH2.0_1X6PIN
+
+                              GND_NFC
+
+                                                                                                      3V3_NFC
+
+                                                                             3V3_NFC
+
+                                       GND_NFC
+
+                                                   3V3_NFC
+
+                                                                                      GPIO13_NFC_SDA           NFC_IRQ
+                                                                                      GPIO14_NFC_SCL           NFC_CSN
+
+2
+
+             1                                                  FM11NT081DI
+                                                   GND_NFC
+NFC_ANT
+  ANT2                                                          I2C0x57
+
+                                                                                                      GND_NFC
+
+                                       GND_NFC                               GND_NFC
+                               VCC_FIX
+                               TRIG_FIX
+                               ECHO_FIX
+                               GND_FIX
+
+                               PH2.0_1X4PIN
+
+          ULTRASONIC-HC-SR04V
+
+sensor
+                                      3V3_IRL                                                  3V3_IRR
+
+GND_IRL  GND_IRL                                IR_LOUT  GND_IRR  GND_IRR                                   IR_ROUT
+                   CATHODE COLLECTOR  GND_IRL                               CATHODE COLLECTOR  GND_IRR
+
+                   ANODE EMITTER                                            ANODE EMITTER
+                   LTH1550-01                                               LTH1550-01
+
+         IR_LOUT                                                  IR_ROUT
+         3V3_IRL                                                  3V3_IRR
+         GND_IRL                                                  GND_IRR
+
+                  2.54_1X3PIN                                              2.54_1X3PIN
+

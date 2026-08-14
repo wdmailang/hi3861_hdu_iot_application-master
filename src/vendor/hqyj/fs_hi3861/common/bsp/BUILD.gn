@@ -1,0 +1,28 @@
+static_library("fs_hi3861_bsp") {
+    sources = [
+        "src/hal_bsp_aw2013.c",
+        "src/hal_bsp_nfc.c",
+        "src/hal_bsp_nfc_to_wifi.c",
+        "src/hal_bsp_pcf8574.c",
+        "src/hal_bsp_ssd1306.c",
+        "src/hal_bsp_wifi.c",
+        "src/oled_show_log.c",
+        "nfc/NT3H.c",
+        "nfc/ndef/ndef.c",
+        "nfc/ndef/rtd/nfcForum.c",
+        "nfc/ndef/rtd/rtdText.c",
+        "nfc/ndef/rtd/rtdUri.c",
+    ]
+
+    include_dirs = [
+        "include",
+        "nfc",
+        "nfc/ndef",
+        "nfc/ndef/rtd",
+        "//utils/native/lite/include",
+        "//kernel/liteos_m/kal/cmsis",
+        "//base/iot_hardware/peripheral/interfaces/kits",
+        "//foundation/communication/wifi_lite/interfaces/wifiservice",
+        "//third_party/cJSON",
+    ]
+}

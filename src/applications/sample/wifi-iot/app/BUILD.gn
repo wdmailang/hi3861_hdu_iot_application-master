@@ -1,0 +1,13 @@
+import("//build/lite/config/component/lite_component.gni")
+
+lite_component("app") {
+    features = [
+        "startup",
+    ]
+
+    deps = [
+        #"//vendor/hqyj/fs_hi3861/demo/test_board:test_board_example",
+        "//vendor/hqyj/fs_hi3861/demo/network_01_wifi_ap:network_wifi_ap_example",
+        "//vendor/hqyj/fs_hi3861/demo/smartCar_uart_udp:smartCar_demo"
+    ]
+}

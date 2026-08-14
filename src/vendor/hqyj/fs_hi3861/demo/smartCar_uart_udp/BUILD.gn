@@ -1,0 +1,34 @@
+static_library("smartCar_demo") {
+    sources = [
+        "smartCar_demo.c",
+        "./task/oled_show_task.c",
+        "./task/uart_recv_task.c",
+        "./task/udp_recv_task.c",
+        "./task/udp_send_task.c",
+        "./task/motor_control.c",
+    ]
+
+    deps = [
+        "//vendor/hqyj/fs_hi3861/common/bsp:fs_hi3861_bsp",
+    ]
+
+    cflags = [
+        "-Wno-unused-variable",
+        "-Wno-unused-but-set-variable",
+        "-Wno-unused-parameter",
+    ]
+
+    include_dirs = [
+        "./task",
+        "./function",
+        "//utils/native/lite/include",
+        "//kernel/liteos_m/kal/cmsis",
+        "//base/iot_hardware/peripheral/interfaces/kits",
+        "//foundation/communication/wifi_lite/interfaces/wifiservice",
+        "//vendor/hqyj/fs_hi3861/common/bsp/include",
+        "//third_party/cJSON",
+        "//vendor/hqyj/fs_hi3861/common/bsp/nfc/ndef",
+        "//vendor/hqyj/fs_hi3861/common/bsp/nfc/ndef/rtd",
+        "//vendor/hqyj/fs_hi3861/common/bsp/nfc",
+    ]
+}

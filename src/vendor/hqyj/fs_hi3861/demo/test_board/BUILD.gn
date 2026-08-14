@@ -1,0 +1,22 @@
+static_library("test_board_example") {
+
+    sources = [
+        "test_board_example.c",
+    ]
+
+    deps = [
+        "//vendor/hqyj/fs_hi3861/common/bsp:fs_hi3861_bsp",
+    ]
+
+    include_dirs = [
+
+        "//utils/native/lite/include",
+
+        "//kernel/liteos_m/kal/cmsis",
+
+        "//base/iot_hardware/peripheral/interfaces/kits",
+
+        "//vendor/hqyj/fs_hi3861/common/bsp/include"
+
+    ]
+}

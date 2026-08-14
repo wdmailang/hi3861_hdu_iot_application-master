@@ -1,0 +1,16 @@
+static_library("oled_example")
+{
+
+sources =
+[
+    "oled_example.c",
+    "ssd1306.c"
+]
+
+
+include_dirs =
+[
+    "."
+]
+
+}

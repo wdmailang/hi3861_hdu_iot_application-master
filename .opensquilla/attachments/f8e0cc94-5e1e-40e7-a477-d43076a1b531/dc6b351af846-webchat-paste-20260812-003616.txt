@@ -1,0 +1,280 @@
+bulid的时候会hi3861_adapter/hals/iot_hardware/wifiiot_lite/libhal_iothardware.hal_iot_gpio.o
+[OHOS INFO] [197/350] gcc cross compiler obj/device/hisilicon/hispark_pegasus/hi3861_adapter/hals/iot_hardware/wifiiot_lite/libhal_iothardware.hal_iot_flash.o
+[OHOS INFO] [198/350] gcc cross compiler obj/device/hisilicon/hispark_pegasus/hi3861_adapter/kal/posix/src/libposix.time.o
+[OHOS INFO] [199/350] gcc cross compiler obj/device/hisilicon/hispark_pegasus/hi3861_adapter/hals/iot_hardware/wifiiot_lite/libhal_iothardware.hal_iot_uart.o
+[OHOS INFO] [200/350] gcc cross compiler obj/device/hisilicon/hispark_pegasus/hi3861_adapter/hals/communication/wifi_lite/wifiservice/source/libwifiservice.wifi_device_util.o
+[OHOS INFO] [201/350] gcc cross compiler obj/device/hisilicon/hispark_pegasus/hi3861_adapter/kal/posix/src/libposix.file.o
+[OHOS INFO] [202/350] gcc cross compiler obj/base/security/huks/services/huks_standard/huks_service/main/core/src/libhuks_3.0_sdk.hks_storage_lite.o
+[OHOS INFO] [203/350] gcc cross compiler obj/device/hisilicon/hispark_pegasus/hi3861_adapter/hals/iot_hardware/wifiiot_lite/libhal_iothardware.hal_reset.o
+[OHOS INFO] [204/350] gcc cross compiler obj/device/hisilicon/hispark_pegasus/hi3861_adapter/hals/iot_hardware/wifiiot_lite/libhal_iothardware.hal_iot_i2c.o
+[OHOS INFO] [205/350] gcc cross compiler obj/device/hisilicon/hispark_pegasus/hi3861_adapter/hals/iot_hardware/wifiiot_lite/libhal_iothardware.hal_iot_pwm.o
+[OHOS INFO] [206/350] gcc cross compiler obj/device/hisilicon/hispark_pegasus/hi3861_adapter/hals/iot_hardware/wifiiot_lite/libhal_iothardware.hal_iot_watchdog.o
+[OHOS INFO] [207/350] gcc cross compiler obj/base/security/huks/frameworks/huks_standard/main/common/src/libhuks_3.0_sdk.hks_base_check.o
+[OHOS INFO] [208/350] gcc cross compiler obj/device/hisilicon/hispark_pegasus/hi3861_adapter/hals/utils/file/src/libhal_file_static.hal_file.o
+[OHOS INFO] [209/350] gcc cross compiler obj/base/security/huks/frameworks/huks_standard/main/crypto_engine/mbedtls/src/libhuks_3.0_sdk.hks_mbedtls_engine.o
+[OHOS INFO] [210/350] gcc cross compiler obj/foundation/communication/softbus_lite/trans_service/source/libdistbus/libtrans_service.tcp_session.o
+[OHOS INFO] [211/350] gcc cross compiler obj/foundation/communication/softbus_lite/trans_service/source/utils/libtrans_service.message.o
+[OHOS INFO] [212/350] gcc cross compiler obj/device/hisilicon/hispark_pegasus/hi3861_adapter/kal/cmsis/libcmsis.cmsis_liteos.o
+[OHOS INFO] [213/350] gcc cross compiler obj/foundation/communication/softbus_lite/trans_service/source/libdistbus/libtrans_service.trans_lock.o
+[OHOS INFO] [214/350] gcc cross compiler obj/foundation/communication/softbus_lite/trans_service/source/utils/libtrans_service.tcp_socket.o
+[OHOS INFO] [215/350] gcc cross compiler obj/foundation/communication/softbus_lite/os_adapter/source/L0/libdiscovery.os_adapter.o
+[OHOS INFO] [216/350] gcc cross compiler obj/foundation/communication/softbus_lite/discovery/discovery_service/source/libdiscovery.discovery_service.o
+[OHOS INFO] [217/350] gcc cross compiler obj/foundation/communication/softbus_lite/trans_service/source/utils/libtrans_service.aes_gcm.o
+[OHOS INFO] [218/350] gcc cross compiler obj/foundation/communication/softbus_lite/discovery/discovery_service/source/libdiscovery.common_info_manager.o
+[OHOS INFO] [219/350] gcc cross compiler obj/foundation/communication/softbus_lite/authmanager/source/libauthmanager.msg_get_deviceid.o
+[OHOS INFO] [220/350] gcc cross compiler obj/base/security/huks/services/huks_standard/huks_service/main/os_dependency/idl/passthrough/libhuks_3.0_sdk.hks_passthrough_access.o
+[OHOS INFO] [221/350] gcc cross compiler obj/device/hisilicon/hispark_pegasus/hi3861_adapter/hals/update/libhal_update_static.hal_hota_board.o
+[OHOS INFO] [222/350] COPY ../../../foundation/distributedschedule/samgr_lite/config/system_capability.json obj/foundation/distributedschedule/samgr_lite/config/system_capability.json
+[OHOS INFO] [223/350] STAMP obj/prebuilts/lite/sysroot/sysroot.stamp
+[OHOS INFO] [224/350] gcc cross compiler obj/device/hisilicon/hispark_pegasus/hi3861_adapter/hals/communication/wifi_lite/wifiservice/source/libwifiservice.wifi_hotspot.o
+[OHOS INFO] [225/350] STAMP obj/foundation/distributedschedule/samgr_lite/ConfigFiles.stamp
+[OHOS INFO] [226/350] STAMP obj/build/lite/prebuilts.stamp
+[OHOS INFO] [227/350] gcc cross compiler obj/foundation/communication/softbus_lite/trans_service/source/libdistbus/libtrans_service.auth_conn_manager.o
+[OHOS INFO] [228/350] gcc cross compiler obj/foundation/distributedschedule/samgr_lite/samgr/adapter/cmsis/libsamgr_adapter.queue_adapter.o
+[OHOS INFO] [229/350] gcc cross compiler obj/foundation/communication/softbus_lite/discovery/coap/source/libdiscovery.coap_socket.o
+[OHOS INFO] [230/350] STAMP obj/applications/sample/wifi-iot/app/startup/startup.stamp
+[OHOS INFO] [231/350] gcc cross compiler obj/foundation/communication/softbus_lite/authmanager/source/libauthmanager.bus_manager.o
+[OHOS INFO] [232/350] gcc cross compiler obj/foundation/communication/softbus_lite/trans_service/source/libdistbus/libtrans_service.tcp_session_manager.o
+[OHOS INFO] [233/350] gcc cross compiler obj/foundation/communication/softbus_lite/discovery/coap/source/libdiscovery.coap_adapter.o
+[OHOS INFO] [234/350] gcc cross compiler obj/foundation/distributedschedule/samgr_lite/communication/broadcast/source/libbroadcast.pub_sub_feature.o
+[OHOS INFO] [235/350] AR libs/libhiview_lite.a
+[OHOS INFO] [236/350] gcc cross compiler obj/foundation/communication/wifi_aware/frameworks/source/libwifiaware.wifiaware.o
+[OHOS INFO] [237/350] gcc cross compiler obj/foundation/communication/softbus_lite/authmanager/source/libauthmanager.wifi_auth_manager.o
+[OHOS INFO] [238/350] gcc cross compiler obj/foundation/communication/softbus_lite/discovery/coap/source/libdiscovery.nstackx_common.o
+[OHOS INFO] [239/350] gcc cross compiler obj/foundation/communication/softbus_lite/authmanager/source/libauthmanager.auth_interface.o
+[OHOS INFO] [240/350] gcc cross compiler obj/foundation/distributedschedule/samgr_lite/samgr/registry/libsamgr.service_registry.o
+[OHOS INFO] [241/350] gcc cross compiler obj/foundation/distributedschedule/samgr_lite/communication/broadcast/source/libbroadcast.broadcast_service.o
+[OHOS INFO] [242/350] gcc cross compiler obj/foundation/communication/softbus_lite/authmanager/source/libauthmanager.auth_conn.o
+[OHOS INFO] [243/350] gcc cross compiler obj/foundation/distributedschedule/samgr_lite/communication/broadcast/source/libbroadcast.pub_sub_implement.o
+[OHOS INFO] [244/350] gcc cross compiler obj/foundation/communication/softbus_lite/discovery/discovery_service/source/libdiscovery.coap_service.o
+[OHOS INFO] [245/350] gcc cross compiler obj/foundation/communication/softbus_lite/discovery/coap/source/libdiscovery.json_payload.o
+[OHOS INFO] [246/350] gcc cross compiler obj/foundation/communication/softbus_lite/discovery/coap/source/libdiscovery.nstackx_device.o
+[OHOS INFO] [247/350] gcc cross compiler obj/foundation/distributedschedule/samgr_lite/samgr/source/libsamgr_source.common.o
+[OHOS INFO] [248/350] gcc cross compiler obj/foundation/distributedschedule/samgr_lite/samgr/source/libsamgr_source.service.o
+[OHOS INFO] [249/350] gcc cross compiler obj/foundation/distributedschedule/samgr_lite/samgr/adapter/cmsis/libsamgr_adapter.thread_adapter.o
+[OHOS INFO] [250/350] gcc cross compiler obj/foundation/communication/softbus_lite/discovery/coap/source/libdiscovery.coap_discover.o
+[OHOS INFO] [251/350] gcc cross compiler obj/foundation/distributedschedule/samgr_lite/samgr/source/libsamgr.samgr_lite.o
+[OHOS INFO] [252/350] gcc cross compiler obj/foundation/distributedschedule/samgr_lite/samgr/source/libsamgr_source.message.o
+[OHOS INFO] [253/350] gcc cross compiler obj/foundation/distributedschedule/samgr_lite/samgr/source/libsamgr_source.task_manager.o
+[OHOS INFO] [254/350] AR libs/libcjson_static.a
+[OHOS INFO] [255/350] AR libs/libhal_wifiaware.a
+[OHOS INFO] [256/350] AR libs/libbootstrap.a
+[OHOS INFO] [257/350] AR libs/libhuks_3.0_sdk.a
+[OHOS INFO] [258/350] AR libs/libcmsis.a
+[OHOS INFO] [259/350] AR libs/libposix.a
+[OHOS INFO] [260/350] AR libs/libhal_iothardware.a
+[OHOS INFO] [261/350] AR libs/libhilog_lite.a
+[OHOS INFO] [262/350] AR libs/libwifiservice.a
+[OHOS INFO] [263/350] AR libs/libhal_file_static.a
+[OHOS INFO] [264/350] AR libs/libhal_update_static.a
+[OHOS INFO] [265/350] AR libs/libtrans_service.a
+[OHOS INFO] [266/350] gcc cross compiler obj/foundation/distributedschedule/samgr_lite/samgr/source/libsamgr_source.iunknown.o
+[OHOS INFO] [267/350] gcc cross compiler obj/foundation/distributedschedule/samgr_lite/samgr/adapter/cmsis/libsamgr_adapter.time_adapter.o
+[OHOS INFO] [268/350] AR libs/libauthmanager.a
+[OHOS INFO] [269/350] AR libs/libbroadcast.a
+[OHOS INFO] [270/350] gcc cross compiler obj/foundation/distributedschedule/samgr_lite/samgr/adapter/cmsis/libsamgr_adapter.memory_adapter.o
+[OHOS INFO] [271/350] gcc cross compiler obj/foundation/distributedschedule/samgr_lite/samgr/source/libsamgr_source.feature.o
+[OHOS INFO] [272/350] gcc cross compiler obj/utils/native/lite/file/src/file_impl_hal/libnative_file.file.o
+[OHOS INFO] [273/350] gcc cross compiler obj/utils/native/lite/kv_store/src/kvstore_common/libutils_kv_store.kvstore_common.o
+[OHOS INFO] [274/350] gcc cross compiler obj/vendor/hisilicon/hispark_pegasus/hals/utils/token/libhal_token_static.hal_token.o
+[OHOS INFO] [275/350] AR libs/libdiscovery.a
+[OHOS INFO] [276/350] gcc cross compiler obj/utils/native/lite/kv_store/src/kvstore_impl_hal/libutils_kv_store.kv_store.o
+[OHOS INFO] [277/350] STAMP obj/vendor/hisilicon/hispark_pegasus/hispark_pegasus.stamp
+[OHOS INFO] [278/350] STAMP obj/build/lite/config/component/cJSON/cjson_ndk.stamp
+[OHOS INFO] [279/350] AR libs/libwifiaware.a
+[OHOS INFO] [280/350] AR libs/libhichainsdk.a
+[OHOS INFO] [281/350] STAMP obj/base/security/huks/frameworks/huks_lite/huks_sdk.stamp
+[OHOS INFO] [282/350] STAMP obj/device/hisilicon/hispark_pegasus/hi3861_adapter/kal/kal.stamp
+[OHOS INFO] [283/350] STAMP obj/base/iot_hardware/peripheral/iothardware_ndk.stamp
+[OHOS INFO] [284/350] STAMP obj/base/hiviewdfx/hilog_lite/frameworks/mini/hilog_lite_ndk.stamp
+[OHOS INFO] [285/350] STAMP obj/base/iot_hardware/peripheral/iothardware.stamp
+[OHOS INFO] [286/350] STAMP obj/device/hisilicon/hispark_pegasus/hi3861_adapter/hals/communication/wifi_lite/wifiservice/wifiservice_ndk.stamp
+[OHOS INFO] [287/350] STAMP obj/foundation/communication/wifi_lite/wifi.stamp
+[OHOS INFO] [288/350] STAMP obj/foundation/communication/softbus_lite/trans_service_ndk.stamp
+[OHOS INFO] [289/350] AR libs/libsamgr_adapter.a
+[OHOS INFO] [290/350] AR libs/libnative_file.a
+[OHOS INFO] [291/350] AR libs/libhal_token_static.a
+[OHOS INFO] [292/350] STAMP obj/foundation/communication/softbus_lite/discovery_ndk.stamp
+[OHOS INFO] [293/350] STAMP obj/foundation/communication/softbus_lite/softbus.stamp
+[OHOS INFO] [294/350] gcc cross compiler obj/vendor/hisilicon/hispark_pegasus/hals/utils/sys_param/libhal_sysparam.hal_sys_param.o
+[OHOS INFO] [295/350] STAMP obj/build/lite/product.stamp
+[OHOS INFO] [296/350] AR libs/libutils_kv_store.a
+[OHOS INFO] [297/350] STAMP obj/base/security/deviceauth/frameworks/deviceauth_lite/hichainsdk.stamp
+[OHOS INFO] [298/350] STAMP obj/device/hisilicon/hispark_pegasus/sdk_liteos/sdk.stamp
+[OHOS INFO] [299/350] AR libs/libsamgr_source.a
+[OHOS INFO] [300/350] STAMP obj/utils/native/lite/file/file.stamp
+[OHOS INFO] [301/350] AR libs/libtoken_static.a
+[OHOS INFO] [302/350] STAMP obj/foundation/communication/softbus_lite/softbus_lite_ndk.stamp
+[OHOS INFO] [303/350] AR libs/libhal_sysparam.a
+[OHOS INFO] [304/350] STAMP obj/utils/native/lite/native_api.stamp
+[OHOS INFO] [305/350] STAMP obj/utils/native/lite/kv_store/kv_store.stamp
+[OHOS INFO] [306/350] STAMP obj/device/hisilicon/hispark_pegasus/sdk_liteos/wifiiot_sdk.stamp
+[OHOS INFO] [307/350] AR libs/libsamgr.a
+[OHOS INFO] [308/350] gcc cross compiler obj/vendor/hqyj/fs_hi3861/common/bsp/src/libnetwork_wifi_ap_example.hal_bsp_wifi.o
+[OHOS INFO] [309/350] STAMP obj/base/startup/syspara_lite/frameworks/token/token.stamp
+[OHOS INFO] [310/350] AR libs/libsysparam.a
+[OHOS INFO] [311/350] gcc cross compiler obj/vendor/hqyj/fs_hi3861/demo/network_01_wifi_ap/libnetwork_wifi_ap_example.network_wifi_ap_example.o
+[OHOS INFO] [312/350] gcc cross compiler obj/vendor/hqyj/fs_hi3861/common/bsp/src/libsmartCar_demo.hal_bsp_aw2013.o
+[OHOS INFO] [313/350] STAMP obj/foundation/distributedschedule/samgr_lite/samgr_lite_ndk.stamp
+[OHOS INFO] [314/350] gcc cross compiler obj/vendor/hqyj/fs_hi3861/common/bsp/src/libsmartCar_demo.hal_bsp_pcf8574.o
+[OHOS INFO] [315/350] STAMP obj/foundation/distributedschedule/samgr_lite/samgr.stamp
+[OHOS INFO] [316/350] gcc cross compiler obj/vendor/hqyj/fs_hi3861/common/bsp/nfc/ndef/rtd/libsmartCar_demo.rtdUri.o
+[OHOS INFO] [317/350] STAMP obj/base/startup/syspara_lite/frameworks/parameter/parameter_notes.stamp
+[OHOS INFO] [318/350] STAMP obj/base/startup/syspara_lite/frameworks/parameter/parameter.stamp
+[OHOS INFO] [319/350] gcc cross compiler obj/vendor/hqyj/fs_hi3861/demo/smartCar_uart_udp/task/libsmartCar_demo.udp_recv_task.o
+[OHOS INFO] [320/350] AR libs/libhota.a
+[OHOS INFO] [321/350] gcc cross compiler obj/vendor/hqyj/fs_hi3861/demo/smartCar_uart_udp/libsmartCar_demo.smartCar_demo.o
+[OHOS INFO] [322/350] gcc cross compiler obj/vendor/hqyj/fs_hi3861/common/bsp/src/libsmartCar_demo.hal_bsp_nfc_to_wifi.o
+[OHOS INFO] [323/350] AR libs/libnetwork_wifi_ap_example.a
+[OHOS INFO] [324/350] gcc cross compiler obj/vendor/hqyj/fs_hi3861/common/bsp/src/libsmartCar_demo.hal_bsp_wifi.o
+[OHOS INFO] [325/350] STAMP obj/base/update/ota_lite/frameworks/ota_lite.stamp
+[OHOS INFO] [326/350] gcc cross compiler obj/vendor/hqyj/fs_hi3861/demo/smartCar_uart_udp/task/libsmartCar_demo.udp_send_task.o
+[OHOS INFO] [327/350] gcc cross compiler obj/utils/native/lite/os_dump/libdump_static.dump_syspara.o
+[OHOS INFO] [328/350] gcc cross compiler obj/vendor/hqyj/fs_hi3861/common/bsp/src/libsmartCar_demo.oled_show_log.o
+[OHOS INFO] [329/350] gcc cross compiler obj/vendor/hqyj/fs_hi3861/demo/smartCar_uart_udp/task/libsmartCar_demo.uart_recv_task.o
+[OHOS INFO] [330/350] gcc cross compiler obj/vendor/hqyj/fs_hi3861/common/bsp/src/libsmartCar_demo.hal_bsp_nfc.o
+[OHOS INFO] [331/350] gcc cross compiler obj/vendor/hqyj/fs_hi3861/common/bsp/nfc/ndef/rtd/libsmartCar_demo.nfcForum.o
+[OHOS INFO] [332/350] gcc cross compiler obj/vendor/hqyj/fs_hi3861/demo/smartCar_uart_udp/task/libsmartCar_demo.oled_show_task.o
+[OHOS INFO] [333/350] gcc cross compiler obj/vendor/hqyj/fs_hi3861/common/bsp/nfc/ndef/rtd/libsmartCar_demo.rtdText.o
+[OHOS INFO] [334/350] gcc cross compiler obj/vendor/hqyj/fs_hi3861/common/bsp/nfc/ndef/libsmartCar_demo.ndef.o
+[OHOS INFO] [335/350] gcc cross compiler obj/vendor/hqyj/fs_hi3861/common/bsp/nfc/libsmartCar_demo.NT3H.o
+[OHOS INFO] [336/350] gcc cross compiler obj/vendor/hqyj/fs_hi3861/common/bsp/src/libsmartCar_demo.hal_bsp_ssd1306.o
+[OHOS INFO] [337/350] gcc cross compiler obj/vendor/hqyj/fs_hi3861/demo/test_board/libtest_board_example.test_board_example.o
+[OHOS INFO] [338/350] gcc cross compiler obj/vendor/hqyj/fs_hi3861/common/bsp/src/libtest_board_example.hal_bsp_ssd1306.o
+[OHOS ERROR] [321/350] gcc cross compiler obj/vendor/hqyj/fs_hi3861/demo/smartCar_uart_udp/libsmartCar_demo.smartCar_demo.o
+[OHOS ERROR] FAILED: obj/vendor/hqyj/fs_hi3861/demo/smartCar_uart_udp/libsmartCar_demo.smartCar_demo.o 
+[OHOS ERROR] riscv32-unknown-elf-gcc.exe -D_XOPEN_SOURCE=700 -DOHOS_DEBUG -D__LITEOS__ -D__LITEOS_M__ -I../../../vendor/hqyj/fs_hi3861/demo/smartCar_uart_udp/task -I../../../vendor/hqyj/fs_hi3861/demo/smartCar_uart_udp/function -I../../../utils/native/lite/include -I../../../kernel/liteos_m/kal/cmsis -I../../../base/iot_hardware/peripheral/interfaces/kits -I../../../foundation/communication/wifi_lite/interfaces/wifiservice -I../../../vendor/hqyj/fs_hi3861/common/bsp/include -I../../../third_party/cJSON -I../../../vendor/hqyj/fs_hi3861/common/bsp/nfc/ndef -I../../../vendor/hqyj/fs_hi3861/common/bsp/nfc/ndef/rtd -I../../../vendor/hqyj/fs_hi3861/common/bsp/nfc -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/include -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/include -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/system/include -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/config -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/config/nv -I../../../utils/native/lite/include -I../../../device/hisilicon/hispark_pegasus/hi3861_adapter/kal/cmsis -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/kernel/base/include -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/targets/hi3861v100/include -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/kernel/include -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/arch/risc-v/rv32im -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/components/lib/libm/include -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/components/lib/libsec/include -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/net/wpa_supplicant-2.7/src/common -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/targets/hi3861v100/plat/riscv -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/kernel/include -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/kernel/extended/runstop -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/components/posix/include -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/components/linux/include -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/third_party/lwip_sack/include -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/components/lib/libc/musl/include -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/components/lib/libc/musl/arch/generic -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/components/lib/libc/musl/arch/riscv32 -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/components/lib/libc/hw/include -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/components/lib/libc/nuttx/include -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/components/lib/libsec/include -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/targets/hi3861v100/config -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/targets/hi3861v100/user -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/targets/hi3861v100/plat -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/targets/hi3861v100/extend/include -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/arch -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/components/lib/libc/bionic/libm -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/shell/include -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/net/telnet/include-Wno-unused-variable -Wno-unused-but-set-variable -Wno-unused-parameter -Os -mabi=ilp32 -falign-functions=2 -msave-restore -fno-optimize-strlen -freorder-blocks-algorithm=simple -fno-schedule-insns -fno-inline-small-functions -fno-inline-functions-called-once -mtune=size -mno-small-data-limit=0 -fno-aggressive-loop-optimizations -std=c99 -Wpointer-arith -Wstrict-prototypes -ffunction-sections -fdata-sections -fno-exceptions -fno-short-enums -Wextra -Wundef -U PRODUCT_CFG_BUILD_TIME -DLOS_COMPILE_LDM -DPRODUCT_USR_SOFT_VER_STR=None -DCYGPKG_POSIX_SIGNALS -D__ECOS__ -D__RTOS_ -DPRODUCT_CFG_HAVE_FEATURE_SYS_ERR_INFO -D__LITEOS__ -DLIB_CONFIGURABLE -DLOSCFG_SHELL -DLOSCFG_CACHE_STATICS -DCUSTOM_AT_COMMAND -DLOS_COMPILE_LDM -DLOS_CONFIG_IPERF3 -DCMSIS_OS_VER=2 -DSECUREC_ENABLE_SCANF_FILE=0 -DCONFIG_AT_COMMAND -DPRODUCT_CFG_CHIP_VER_STR=Hi3861V100 -DCHIP_VER_Hi3861 -DPRODUCT_CFG_SOFT_VER_STR=Hi3861 -DHI_BOARD_ASIC -DHI_ON_FLASH-DLITEOS_WIFI_IOT_VERSION -mabi=ilp32 -falign-functions=2 -msave-restore -fno-optimize-strlen -freorder-blocks-algorithm=simple -fno-schedule-insns -fno-inline-small-functions -fno-inline-functions-called-once -mtune=size -mno-small-data-limit=0 -fno-aggressive-loop-optimizations -std=c99 -Wpointer-arith -Wstrict-prototypes -ffunction-sections -fdata-sections -fno-exceptions -fno-short-enums -Wextra -Wundef -U PRODUCT_CFG_BUILD_TIME -DLOS_COMPILE_LDM -DPRODUCT_USR_SOFT_VER_STR=None -DCYGPKG_POSIX_SIGNALS -D__ECOS__ -D__RTOS_ -DPRODUCT_CFG_HAVE_FEATURE_SYS_ERR_INFO -D__LITEOS__ -DLIB_CONFIGURABLE -DLOSCFG_SHELL -DLOSCFG_CACHE_STATICS -DCUSTOM_AT_COMMAND -DLOS_COMPILE_LDM -DLOS_CONFIG_IPERF3 -DCMSIS_OS_VER=2 -DSECUREC_ENABLE_SCANF_FILE=0 -DCONFIG_AT_COMMAND -DPRODUCT_CFG_CHIP_VER_STR=Hi3861V100 -DCHIP_VER_Hi3861 -DPRODUCT_CFG_SOFT_VER_STR=Hi3861 -DHI_BOARD_ASIC -DHI_ON_FLASH -DLITEOS_WIFI_IOT_VERSION -march=rv32imac -fno-common -fno-builtin -fno-strict-aliasing -Wall -fsigned-char -fstack-protector-all -std=c99 -c ../../../vendor/hqyj/fs_hi3861/demo/smartCar_uart_udp/smartCar_demo.c -o obj/vendor/hqyj/fs_hi3861/demo/smartCar_uart_udp/libsmartCar_demo.smartCar_demo.o
+[OHOS ERROR] ../../../vendor/hqyj/fs_hi3861/demo/smartCar_uart_udp/smartCar_demo.c: In function 'nfc_connect_wifi_init':
+[OHOS ERROR] ../../../vendor/hqyj/fs_hi3861/demo/smartCar_uart_udp/smartCar_demo.c:87:9: warning: suggest parentheses around assignment used as truth value[-Wparentheses]
+[OHOS ERROR]      if (result_code = NT3HReadHeaderNfc(&ndefLen, &ndef_Header)!= true) {
+[OHOS ERROR]          ^~~~~~~~~~~
+[OHOS ERROR] ../../../vendor/hqyj/fs_hi3861/demo/smartCar_uart_udp/smartCar_demo.c:103:9: warning: suggest parentheses around assignment used as truth value [-Wparentheses]
+[OHOS ERROR]      if (result_code = get_NDEFDataPackage(ndefBuff, ndefLen) !=HI_ERR_SUCCESS) {
+[OHOS ERROR]          ^~~~~~~~~~~
+[OHOS ERROR] ../../../vendor/hqyj/fs_hi3861/demo/smartCar_uart_udp/smartCar_demo.c: At top level:
+[OHOS ERROR] ../../../vendor/hqyj/fs_hi3861/demo/smartCar_uart_udp/smartCar_demo.c:124:5: error: conflicting types for 'udp_init'
+[OHOS ERROR]  int udp_init(void)
+[OHOS ERROR]      ^~~~~~~~
+[OHOS ERROR] In file included from ../../../device/hisilicon/hispark_pegasus/sdk_liteos/third_party/lwip_sack/include/lwip/dhcp.h:46:0,
+[OHOS ERROR]                  from ../../../device/hisilicon/hispark_pegasus/sdk_liteos/third_party/lwip_sack/include/lwip/netifapi.h:43,
+[OHOS ERROR]                  from ../../../vendor/hqyj/fs_hi3861/demo/smartCar_uart_udp/smartCar_demo.c:42:
+[OHOS ERROR] ../../../device/hisilicon/hispark_pegasus/sdk_liteos/third_party/lwip_sack/include/lwip/udp.h:173:18: note: previous declaration of 'udp_init'was here
+[OHOS ERROR]  void             udp_init       (void);
+[OHOS ERROR]                   ^~~~~~~~
+[OHOS ERROR] ../../../vendor/hqyj/fs_hi3861/demo/smartCar_uart_udp/smartCar_demo.c: In function 'udp_init':
+[OHOS ERROR] ../../../vendor/hqyj/fs_hi3861/demo/smartCar_uart_udp/smartCar_demo.c:143:21: warning: comparison of unsigned expression < 0 is always false [-Wtype-limits]
+[OHOS ERROR]      if (result_code < 0) {
+[OHOS ERROR]                      ^
+[OHOS ERROR] [322/350] gcc cross compiler obj/vendor/hqyj/fs_hi3861/common/bsp/src/libsmartCar_demo.hal_bsp_nfc_to_wifi.o
+[OHOS ERROR] FAILED: obj/vendor/hqyj/fs_hi3861/common/bsp/src/libsmartCar_demo.hal_bsp_nfc_to_wifi.o 
+[OHOS ERROR] riscv32-unknown-elf-gcc.exe -D_XOPEN_SOURCE=700 -DOHOS_DEBUG -D__LITEOS__ -D__LITEOS_M__ -I../../../vendor/hqyj/fs_hi3861/demo/smartCar_uart_udp/task -I../../../vendor/hqyj/fs_hi3861/demo/smartCar_uart_udp/function -I../../../utils/native/lite/include -I../../../kernel/liteos_m/kal/cmsis -I../../../base/iot_hardware/peripheral/interfaces/kits -I../../../foundation/communication/wifi_lite/interfaces/wifiservice -I../../../vendor/hqyj/fs_hi3861/common/bsp/include -I../../../third_party/cJSON -I../../../vendor/hqyj/fs_hi3861/common/bsp/nfc/ndef -I../../../vendor/hqyj/fs_hi3861/common/bsp/nfc/ndef/rtd -I../../../vendor/hqyj/fs_hi3861/common/bsp/nfc -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/include -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/include -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/system/include -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/config -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/config/nv -I../../../utils/native/lite/include -I../../../device/hisilicon/hispark_pegasus/hi3861_adapter/kal/cmsis -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/kernel/base/include -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/targets/hi3861v100/include -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/kernel/include -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/arch/risc-v/rv32im -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/components/lib/libm/include -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/components/lib/libsec/include -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/net/wpa_supplicant-2.7/src/common -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/targets/hi3861v100/plat/riscv -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/kernel/include -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/kernel/extended/runstop -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/components/posix/include -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/components/linux/include -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/third_party/lwip_sack/include -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/components/lib/libc/musl/include -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/components/lib/libc/musl/arch/generic -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/components/lib/libc/musl/arch/riscv32 -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/components/lib/libc/hw/include -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/components/lib/libc/nuttx/include -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/components/lib/libsec/include -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/targets/hi3861v100/config -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/targets/hi3861v100/user -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/targets/hi3861v100/plat -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/targets/hi3861v100/extend/include -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/arch -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/components/lib/libc/bionic/libm -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/shell/include -I../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/net/telnet/include-Wno-unused-variable -Wno-unused-but-set-variable -Wno-unused-parameter -Os -mabi=ilp32 -falign-functions=2 -msave-restore -fno-optimize-strlen -freorder-blocks-algorithm=simple -fno-schedule-insns -fno-inline-small-functions -fno-inline-functions-called-once -mtune=size -mno-small-data-limit=0 -fno-aggressive-loop-optimizations -std=c99 -Wpointer-arith -Wstrict-prototypes -ffunction-sections -fdata-sections -fno-exceptions -fno-short-enums -Wextra -Wundef -U PRODUCT_CFG_BUILD_TIME -DLOS_COMPILE_LDM -DPRODUCT_USR_SOFT_VER_STR=None -DCYGPKG_POSIX_SIGNALS -D__ECOS__ -D__RTOS_ -DPRODUCT_CFG_HAVE_FEATURE_SYS_ERR_INFO -D__LITEOS__ -DLIB_CONFIGURABLE -DLOSCFG_SHELL -DLOSCFG_CACHE_STATICS -DCUSTOM_AT_COMMAND -DLOS_COMPILE_LDM -DLOS_CONFIG_IPERF3 -DCMSIS_OS_VER=2 -DSECUREC_ENABLE_SCANF_FILE=0 -DCONFIG_AT_COMMAND -DPRODUCT_CFG_CHIP_VER_STR=Hi3861V100 -DCHIP_VER_Hi3861 -DPRODUCT_CFG_SOFT_VER_STR=Hi3861 -DHI_BOARD_ASIC -DHI_ON_FLASH-DLITEOS_WIFI_IOT_VERSION -mabi=ilp32 -falign-functions=2 -msave-restore -fno-optimize-strlen -freorder-blocks-algorithm=simple -fno-schedule-insns -fno-inline-small-functions -fno-inline-functions-called-once -mtune=size -mno-small-data-limit=0 -fno-aggressive-loop-optimizations -std=c99 -Wpointer-arith -Wstrict-prototypes -ffunction-sections -fdata-sections -fno-exceptions -fno-short-enums -Wextra -Wundef -U PRODUCT_CFG_BUILD_TIME -DLOS_COMPILE_LDM -DPRODUCT_USR_SOFT_VER_STR=None -DCYGPKG_POSIX_SIGNALS -D__ECOS__ -D__RTOS_ -DPRODUCT_CFG_HAVE_FEATURE_SYS_ERR_INFO -D__LITEOS__ -DLIB_CONFIGURABLE -DLOSCFG_SHELL -DLOSCFG_CACHE_STATICS -DCUSTOM_AT_COMMAND -DLOS_COMPILE_LDM -DLOS_CONFIG_IPERF3 -DCMSIS_OS_VER=2 -DSECUREC_ENABLE_SCANF_FILE=0 -DCONFIG_AT_COMMAND -DPRODUCT_CFG_CHIP_VER_STR=Hi3861V100 -DCHIP_VER_Hi3861 -DPRODUCT_CFG_SOFT_VER_STR=Hi3861 -DHI_BOARD_ASIC -DHI_ON_FLASH -DLITEOS_WIFI_IOT_VERSION -march=rv32imac -fno-common -fno-builtin -fno-strict-aliasing -Wall -fsigned-char -fstack-protector-all -std=c99 -c ../../../vendor/hqyj/fs_hi3861/common/bsp/src/hal_bsp_nfc_to_wifi.c -o obj/vendor/hqyj/fs_hi3861/common/bsp/src/libsmartCar_demo.hal_bsp_nfc_to_wifi.o
+[OHOS ERROR] ../../../vendor/hqyj/fs_hi3861/common/bsp/src/hal_bsp_nfc_to_wifi.c: In function 'ios_GetWiFi_ssid_passwd':
+[OHOS ERROR] ../../../vendor/hqyj/fs_hi3861/common/bsp/src/hal_bsp_nfc_to_wifi.c:40:5: warning: implicit declaration of function 'memset_s'; did you mean 'memset'? [-Wimplicit-function-declaration]
+[OHOS ERROR]      memset_s(dataType_buff, dataType_len + 1, 0, dataType_len +1);
+[OHOS ERROR]      ^~~~~~~~
+[OHOS ERROR]      memset
+[OHOS ERROR] ../../../vendor/hqyj/fs_hi3861/common/bsp/src/hal_bsp_nfc_to_wifi.c:42:9: warning: implicit declaration of function 'memcpy_s'; did you mean 'memcpy'? [-Wimplicit-function-declaration]
+[OHOS ERROR]      if (memcpy_s(dataType_buff, dataType_len + 1, nfc_buff + OFFSET_HEAD, dataType_len) == 0) {
+[OHOS ERROR]          ^~~~~~~~
+[OHOS ERROR]          memcpy
+[OHOS ERROR] ../../../vendor/hqyj/fs_hi3861/common/bsp/src/hal_bsp_nfc_to_wifi.c:46:20: warning: pointer targets in passing argument 1 of 'strcmp' differ in signedness [-Wpointer-sign]
+[OHOS ERROR]          if (strcmp(dataType_buff, "application/vnd.wfa.wsc") ==0) {
+[OHOS ERROR]                     ^~~~~~~~~~~~~
+[OHOS ERROR] In file included from ../../../vendor/hqyj/fs_hi3861/common/bsp/src/hal_bsp_nfc_to_wifi.c:18:0:
+[OHOS ERROR] ../../../device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/components/lib/libc/musl/include/string.h:256:5: note: expected'const char *' but argument is of type 'uint8_t * {aka unsigned char *}'
+[OHOS ERROR]  int strcmp (const char *, const char *);
+[OHOS ERROR]      ^~~~~~
+[OHOS ERROR] ../../../vendor/hqyj/fs_hi3861/common/bsp/src/hal_bsp_nfc_to_wifi.c: In function 'wechat_GetWiFi_ssid_passwd':
+[OHOS ERROR] ../../../vendor/hqyj/fs_hi3861/common/bsp/src/hal_bsp_nfc_to_wifi.c:85:31: warning: pointer targets in passing argument 1 of 'cJSON_Parse' differ in signedness [-Wpointer-sign]
+[OHOS ERROR]      cJSON *root = cJSON_Parse(payload);
+[OHOS ERROR]                                ^~~~~~~
+[OHOS ERROR] In file included from ../../../vendor/hqyj/fs_hi3861/common/bsp/src/hal_bsp_nfc_to_wifi.c:20:0:
+[OHOS ERROR] ../../../third_party/cJSON/cJSON.h:148:23: note: expected 'constchar *' but argument is of type 'uint8_t * {aka unsigned char *}'
+[OHOS ERROR]  CJSON_PUBLIC(cJSON *) cJSON_Parse(const char *value);
+[OHOS ERROR]                        ^~~~~~~~~~~
+[OHOS ERROR] ../../../vendor/hqyj/fs_hi3861/common/bsp/src/hal_bsp_nfc_to_wifi.c:90:13: warning: implicit declaration of function 'strcpy_s'; did you mean 'strcpy'? [-Wimplicit-function-declaration]
+[OHOS ERROR]          if (strcpy_s(wifi_name, strlen(ssid->valuestring) + 1, ssid->valuestring) == 0) {
+[OHOS ERROR]              ^~~~~~~~
+[OHOS ERROR]              strcpy
+[OHOS ERROR] In file included from ../../../vendor/hqyj/fs_hi3861/common/bsp/include/hal_bsp_nfc.h:21:0,
+[OHOS ERROR]                  from ../../../vendor/hqyj/fs_hi3861/common/bsp/src/hal_bsp_nfc_to_wifi.c:22:
+[OHOS ERROR] ../../../vendor/hqyj/fs_hi3861/common/bsp/src/hal_bsp_nfc_to_wifi.c: In function 'NFC_configuresWiFiNetwork':
+[OHOS ERROR] ../../../device/hisilicon/hispark_pegasus/sdk_liteos/include/hi_errno.h:24:62: error: 'hi_u32' undeclared (first use in this function)
+[OHOS ERROR]  #define  HI_ERR_FAILURE                                     (hi_u32)(-1)
+[OHOS ERROR]                                                               ^
+[OHOS ERROR] ../../../vendor/hqyj/fs_hi3861/common/bsp/src/hal_bsp_nfc_to_wifi.c:124:16: note: in expansion of macro 'HI_ERR_FAILURE'
+[OHOS ERROR]          return HI_ERR_FAILURE;
+[OHOS ERROR]                 ^~~~~~~~~~~~~~
+[OHOS ERROR] ../../../device/hisilicon/hispark_pegasus/sdk_liteos/include/hi_errno.h:24:62: note: each undeclared identifier is reported only once for eachfunction it appears in
+[OHOS ERROR]  #define  HI_ERR_FAILURE                                     (hi_u32)(-1)
+[OHOS ERROR]                                                               ^
+[OHOS ERROR] ../../../vendor/hqyj/fs_hi3861/common/bsp/src/hal_bsp_nfc_to_wifi.c:124:16: note: in expansion of macro 'HI_ERR_FAILURE'
+[OHOS ERROR]          return HI_ERR_FAILURE;
+[OHOS ERROR]                 ^~~~~~~~~~~~~~
+[OHOS ERROR] ../../../vendor/hqyj/fs_hi3861/common/bsp/src/hal_bsp_nfc_to_wifi.c:132:42: warning: pointer targets in passing argument 1 of 'wechat_GetWiFi_ssid_passwd' differ in signedness [-Wpointer-sign]
+[OHOS ERROR]          ret = wechat_GetWiFi_ssid_passwd(ndefBuff, wifi_name, wifi_passwd);
+[OHOS ERROR]                                           ^~~~~~~~
+[OHOS ERROR] ../../../vendor/hqyj/fs_hi3861/common/bsp/src/hal_bsp_nfc_to_wifi.c:70:9: note: expected 'const char *' but argument is of type 'uint8_t * {aka unsigned char *}'
+[OHOS ERROR]  uint8_t wechat_GetWiFi_ssid_passwd(const char *nfc_buff, char *wifi_name, char *wifi_passwd)
+[OHOS ERROR]          ^~~~~~~~~~~~~~~~~~~~~~~~~~
+[OHOS ERROR] ../../../vendor/hqyj/fs_hi3861/common/bsp/src/hal_bsp_nfc_to_wifi.c:132:52: warning: pointer targets in passing argument 2 of 'wechat_GetWiFi_ssid_passwd' differ in signedness [-Wpointer-sign]
+[OHOS ERROR]          ret = wechat_GetWiFi_ssid_passwd(ndefBuff, wifi_name, wifi_passwd);
+[OHOS ERROR]                                                     ^~~~~~~~~
+[OHOS ERROR] ../../../vendor/hqyj/fs_hi3861/common/bsp/src/hal_bsp_nfc_to_wifi.c:70:9: note: expected 'char *' but argument is of type 'uint8_t * {aka unsigned char *}'
+[OHOS ERROR]  uint8_t wechat_GetWiFi_ssid_passwd(const char *nfc_buff, char *wifi_name, char *wifi_passwd)
+[OHOS ERROR]          ^~~~~~~~~~~~~~~~~~~~~~~~~~
+[OHOS ERROR] ../../../vendor/hqyj/fs_hi3861/common/bsp/src/hal_bsp_nfc_to_wifi.c:132:63: warning: pointer targets in passing argument 3 of 'wechat_GetWiFi_ssid_passwd' differ in signedness [-Wpointer-sign]
+[OHOS ERROR]          ret = wechat_GetWiFi_ssid_passwd(ndefBuff, wifi_name, wifi_passwd);
+[OHOS ERROR]                                                                ^~~~~~~~~~~
+[OHOS ERROR] ../../../vendor/hqyj/fs_hi3861/common/bsp/src/hal_bsp_nfc_to_wifi.c:70:9: note: expected 'char *' but argument is of type 'uint8_t * {aka unsigned char *}'
+[OHOS ERROR]  uint8_t wechat_GetWiFi_ssid_passwd(const char *nfc_buff, char *wifi_name, char *wifi_passwd)
+[OHOS ERROR]          ^~~~~~~~~~~~~~~~~~~~~~~~~~
+[OHOS ERROR] ../../../vendor/hqyj/fs_hi3861/common/bsp/src/hal_bsp_nfc_to_wifi.c:134:39: warning: pointer targets in passing argument 1 of 'ios_GetWiFi_ssid_passwd' differ in signedness [-Wpointer-sign]
+[OHOS ERROR]          ret = ios_GetWiFi_ssid_passwd(ndefBuff, wifi_name, wifi_passwd);
+[OHOS ERROR]                                        ^~~~~~~~
+[OHOS ERROR] ../../../vendor/hqyj/fs_hi3861/common/bsp/src/hal_bsp_nfc_to_wifi.c:32:9: note: expected 'const char *' but argument is of type 'uint8_t * {aka unsigned char *}'
+[OHOS ERROR]  uint8_t ios_GetWiFi_ssid_passwd(const char *nfc_buff, char *wifi_name, char *wifi_passwd)
+[OHOS ERROR]          ^~~~~~~~~~~~~~~~~~~~~~~
+[OHOS ERROR] ../../../vendor/hqyj/fs_hi3861/common/bsp/src/hal_bsp_nfc_to_wifi.c:134:49: warning: pointer targets in passing argument 2 of 'ios_GetWiFi_ssid_passwd' differ in signedness [-Wpointer-sign]
+[OHOS ERROR]          ret = ios_GetWiFi_ssid_passwd(ndefBuff, wifi_name, wifi_passwd);
+[OHOS ERROR]                                                  ^~~~~~~~~
+[OHOS ERROR] ../../../vendor/hqyj/fs_hi3861/common/bsp/src/hal_bsp_nfc_to_wifi.c:32:9: note: expected 'char *' but argument is of type 'uint8_t * {aka unsigned char *}'
+[OHOS ERROR]  uint8_t ios_GetWiFi_ssid_passwd(const char *nfc_buff, char *wifi_name, char *wifi_passwd)
+[OHOS ERROR]          ^~~~~~~~~~~~~~~~~~~~~~~
+[OHOS ERROR] ../../../vendor/hqyj/fs_hi3861/common/bsp/src/hal_bsp_nfc_to_wifi.c:134:60: warning: pointer targets in passing argument 3 of 'ios_GetWiFi_ssid_passwd' differ in signedness [-Wpointer-sign]
+[OHOS ERROR]          ret = ios_GetWiFi_ssid_passwd(ndefBuff, wifi_name, wifi_passwd);
+[OHOS ERROR]                                                             ^~~~~~~~~~~
+[OHOS ERROR] ../../../vendor/hqyj/fs_hi3861/common/bsp/src/hal_bsp_nfc_to_wifi.c:32:9: note: expected 'char *' but argument is of type 'uint8_t * {aka unsigned char *}'
+[OHOS ERROR]  uint8_t ios_GetWiFi_ssid_passwd(const char *nfc_buff, char *wifi_name, char *wifi_passwd)
+[OHOS ERROR]          ^~~~~~~~~~~~~~~~~~~~~~~
+[OHOS ERROR] ../../../vendor/hqyj/fs_hi3861/common/bsp/src/hal_bsp_nfc_to_wifi.c:141:50: warning: pointer targets in passing argument 1 of 'WiFi_connectHotspots' differ in signedness [-Wpointer-sign]
+[OHOS ERROR]          if (WIFI_SUCCESS == WiFi_connectHotspots(wifi_name, wifi_passwd)) {
+[OHOS ERROR]                                                   ^~~~~~~~~
+[OHOS ERROR] In file included from ../../../vendor/hqyj/fs_hi3861/common/bsp/src/hal_bsp_nfc_to_wifi.c:23:0:
+[OHOS ERROR] ../../../vendor/hqyj/fs_hi3861/common/bsp/include/hal_bsp_wifi.h:37:15: note: expected 'const char *' but argument is of type 'uint8_t * {aka unsigned char *}'
+[OHOS ERROR]  WifiErrorCode WiFi_connectHotspots(const char *ssid, const char*psk);
+[OHOS ERROR]                ^~~~~~~~~~~~~~~~~~~~
+[OHOS ERROR] ../../../vendor/hqyj/fs_hi3861/common/bsp/src/hal_bsp_nfc_to_wifi.c:141:61: warning: pointer targets in passing argument 2 of 'WiFi_connectHotspots' differ in signedness [-Wpointer-sign]
+[OHOS ERROR]          if (WIFI_SUCCESS == WiFi_connectHotspots(wifi_name, wifi_passwd)) {
+[OHOS ERROR]                                                              ^~~~~~~~~~~
+[OHOS ERROR] In file included from ../../../vendor/hqyj/fs_hi3861/common/bsp/src/hal_bsp_nfc_to_wifi.c:23:0:
+[OHOS ERROR] ../../../vendor/hqyj/fs_hi3861/common/bsp/include/hal_bsp_wifi.h:37:15: note: expected 'const char *' but argument is of type 'uint8_t * {aka unsigned char *}'
+[OHOS ERROR]  WifiErrorCode WiFi_connectHotspots(const char *ssid, const char*psk);
+[OHOS ERROR]                ^~~~~~~~~~~~~~~~~~~~
+[OHOS ERROR] you can check build log in D:\hi3861_hdu_iot_application-master\src\out\hispark_pegasus\wifiiot_hispark_pegasus\build.log
+[OHOS ERROR] command: "D:\DevTools_Hi3861V100_v1.0\thirdparty\python38\scripts\ninja.exe -w dupbuild=warn -C D:\hi3861_hdu_iot_application-master\src\out\hispark_pegasus\wifiiot_hispark_pegasus" failed
+[OHOS ERROR] return code: 1
+[OHOS ERROR] execution path: D:\hi3861_hdu_iot_application-master\src
+scons: *** [src\out\hispark_pegasus\wifiiot_hispark_pegasus\target.elf] Failed to build!
+
+please check the compilation log: C:\Users\Administrator\.deveco-device-tool\logs\build\build.log
+========================= [FAILED] Took 9.84 seconds =========================
+
+Environment    Target     Status    Duration
+-------------  ---------  --------  ------------
+hi3861         clean      SUCCESS   00:00:00.901
+hi3861         buildprog  FAILED    00:00:09.842
+=================== 1 failed, 1 succeeded in 00:00:10.743 ===================
+
+ *  The terminal process "D:\DevEco-Device-Tool\core\deveco-venv\Scripts\hos.exe 'run', '--target', 'clean', '--target', 'buildprog', '--project-dir', 'D:\hi3861_hdu_iot_application-master', '--environment', 'hi3861'" terminated withexit code: 1. 
+ *  Terminal will be reused by tasks, press any key to close it.

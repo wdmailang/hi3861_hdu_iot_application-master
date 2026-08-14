@@ -1,0 +1,229 @@
+这三个我都要，但是编译还是[OHOS INFO] [237/350] gcc cross compiler obj/foundation/communication/softbus_lite/discovery/coap/source/libdiscovery.nstackx_common.o
+[OHOS INFO] [238/350] gcc cross compiler obj/foundation/communication/softbus_lite/authmanager/source/libauthmanager.msg_get_deviceid.o
+[OHOS INFO] [239/350] gcc cross compiler obj/foundation/distributedschedule/samgr_lite/samgr/source/libsamgr_source.iunknown.o
+[OHOS INFO] [240/350] AR libs/libhilog_lite.a
+[OHOS INFO] [241/350] STAMP obj/build/lite/config/component/cJSON/cjson_ndk.stamp
+[OHOS INFO] [242/350] AR libs/libwifiservice.a
+[OHOS INFO] [243/350] gcc cross compiler obj/foundation/communication/softbus_lite/discovery/coap/source/libdiscovery.json_payload.o
+[OHOS INFO] [244/350] AR libs/libhal_update_static.a
+[OHOS INFO] [245/350] gcc cross compiler obj/foundation/communication/softbus_lite/authmanager/source/libauthmanager.auth_interface.o
+[OHOS INFO] [246/350] AR libs/libcmsis.a
+[OHOS INFO] [247/350] gcc cross compiler obj/foundation/distributedschedule/samgr_lite/samgr/source/libsamgr_source.service.o
+[OHOS INFO] [248/350] AR libs/libhal_file_static.a
+[OHOS INFO] [249/350] AR libs/libposix.a
+[OHOS INFO] [250/350] gcc cross compiler obj/foundation/distributedschedule/samgr_lite/samgr/source/libsamgr_source.task_manager.o
+[OHOS INFO] [251/350] gcc cross compiler obj/base/security/huks/services/huks_standard/huks_service/main/core/src/libhuks_3.0_sdk.hks_client_service.o
+[OHOS INFO] [252/350] gcc cross compiler obj/foundation/communication/softbus_lite/discovery/discovery_service/source/libdiscovery.coap_service.o
+[OHOS INFO] [253/350] STAMP obj/base/iot_hardware/peripheral/iothardware.stamp
+[OHOS INFO] [254/350] STAMP obj/base/iot_hardware/peripheral/iothardware_ndk.stamp
+[OHOS INFO] [255/350] gcc cross compiler obj/foundation/communication/softbus_lite/discovery/coap/source/libdiscovery.nstackx_device.o
+[OHOS INFO] [256/350] gcc cross compiler obj/utils/native/lite/file/src/file_impl_hal/libnative_file.file.o
+[OHOS INFO] [257/350] AR libs/libtrans_service.a
+[OHOS INFO] [258/350] gcc cross compiler obj/foundation/distributedschedule/samgr_lite/samgr/source/libsamgr_source.message.o
+[OHOS INFO] [259/350] gcc cross compiler obj/foundation/communication/wifi_aware/frameworks/source/libwifiaware.wifiaware.o
+[OHOS INFO] [260/350] gcc cross compiler obj/foundation/distributedschedule/samgr_lite/samgr/source/libsamgr_source.common.o
+[OHOS INFO] [261/350] gcc cross compiler obj/foundation/distributedschedule/samgr_lite/communication/broadcast/source/libbroadcast.broadcast_service.o
+[OHOS INFO] [262/350] COPY ../../../foundation/distributedschedule/samgr_lite/config/system_capability.json obj/foundation/distributedschedule/samgr_lite/config/system_capability.json
+[OHOS INFO] [263/350] STAMP obj/base/hiviewdfx/hilog_lite/frameworks/mini/hilog_lite_ndk.stamp
+[OHOS INFO] [264/350] gcc cross compiler obj/foundation/distributedschedule/samgr_lite/samgr/registry/libsamgr.service_registry.o
+[OHOS INFO] [265/350] gcc cross compiler obj/foundation/distributedschedule/samgr_lite/communication/broadcast/source/libbroadcast.pub_sub_feature.o
+[OHOS INFO] [266/350] gcc cross compiler obj/foundation/distributedschedule/samgr_lite/communication/broadcast/source/libbroadcast.pub_sub_implement.o
+[OHOS INFO] [267/350] STAMP obj/device/hisilicon/hispark_pegasus/hi3861_adapter/hals/communication/wifi_lite/wifiservice/wifiservice_ndk.stamp
+[OHOS INFO] [268/350] gcc cross compiler obj/foundation/communication/softbus_lite/discovery/coap/source/libdiscovery.coap_discover.o
+[OHOS INFO] [269/350] STAMP obj/foundation/communication/wifi_lite/wifi.stamp
+[OHOS INFO] [270/350] AR libs/libauthmanager.a
+[OHOS INFO] [271/350] gcc cross compiler obj/foundation/distributedschedule/samgr_lite/samgr/adapter/cmsis/libsamgr_adapter.time_adapter.o
+[OHOS INFO] [272/350] gcc cross compiler obj/foundation/distributedschedule/samgr_lite/samgr/adapter/cmsis/libsamgr_adapter.queue_adapter.o
+[OHOS INFO] [273/350] gcc cross compiler obj/foundation/distributedschedule/samgr_lite/samgr/adapter/cmsis/libsamgr_adapter.thread_adapter.o
+[OHOS INFO] [274/350] STAMP obj/device/hisilicon/hispark_pegasus/hi3861_adapter/kal/kal.stamp
+[OHOS INFO] [275/350] gcc cross compiler obj/foundation/distributedschedule/samgr_lite/samgr/adapter/cmsis/libsamgr_adapter.memory_adapter.o
+[OHOS INFO] [276/350] AR libs/libhuks_3.0_sdk.a
+[OHOS INFO] [277/350] gcc cross compiler obj/utils/native/lite/kv_store/src/kvstore_common/libutils_kv_store.kvstore_common.o
+[OHOS INFO] [278/350] STAMP obj/vendor/hisilicon/hispark_pegasus/hispark_pegasus.stamp
+[OHOS INFO] [279/350] AR libs/libnative_file.a
+[OHOS INFO] [280/350] STAMP obj/foundation/communication/softbus_lite/trans_service_ndk.stamp
+[OHOS INFO] [281/350] gcc cross compiler obj/vendor/hisilicon/hispark_pegasus/hals/utils/token/libhal_token_static.hal_token.o
+[OHOS INFO] [282/350] AR libs/libwifiaware.a
+[OHOS INFO] [283/350] gcc cross compiler obj/utils/native/lite/kv_store/src/kvstore_impl_hal/libutils_kv_store.kv_store.o
+[OHOS INFO] [284/350] STAMP obj/foundation/distributedschedule/samgr_lite/ConfigFiles.stamp
+[OHOS INFO] [285/350] gcc cross compiler obj/vendor/hqyj/fs_hi3861/common/bsp/src/libsmartCar_demo.hal_bsp_pcf8574.o
+[OHOS INFO] [286/350] AR libs/libbroadcast.a
+[OHOS INFO] [287/350] AR libs/libdiscovery.a
+[OHOS INFO] [288/350] gcc cross compiler obj/foundation/distributedschedule/samgr_lite/samgr/source/libsamgr.samgr_lite.o
+[OHOS INFO] [289/350] STAMP obj/device/hisilicon/hispark_pegasus/sdk_liteos/sdk.stamp
+[OHOS INFO] [290/350] AR libs/libsamgr_adapter.a
+[OHOS INFO] [291/350] AR libs/libhichainsdk.a
+[OHOS INFO] [292/350] gcc cross compiler obj/vendor/hisilicon/hispark_pegasus/hals/utils/sys_param/libhal_sysparam.hal_sys_param.o
+[OHOS INFO] [293/350] STAMP obj/base/security/huks/frameworks/huks_lite/huks_sdk.stamp
+[OHOS INFO] [294/350] STAMP obj/build/lite/product.stamp
+[OHOS INFO] [295/350] STAMP obj/utils/native/lite/file/file.stamp
+[OHOS INFO] [296/350] AR libs/libhal_token_static.a
+[OHOS INFO] [297/350] AR libs/libutils_kv_store.a
+[OHOS INFO] [298/350] STAMP obj/foundation/communication/softbus_lite/discovery_ndk.stamp
+[OHOS INFO] [299/350] STAMP obj/foundation/communication/softbus_lite/softbus.stamp
+[OHOS INFO] [300/350] STAMP obj/device/hisilicon/hispark_pegasus/sdk_liteos/wifiiot_sdk.stamp
+[OHOS INFO] [301/350] gcc cross compiler obj/vendor/hqyj/fs_hi3861/demo/network_01_wifi_ap/libnetwork_wifi_ap_example.network_wifi_ap_example.o
+[OHOS INFO] [302/350] AR libs/libsamgr_source.a
+[OHOS INFO] [303/350] STAMP obj/base/security/deviceauth/frameworks/deviceauth_lite/hichainsdk.stamp
+[OHOS INFO] [304/350] AR libs/libhal_sysparam.a
+[OHOS INFO] [305/350] gcc cross compiler obj/vendor/hqyj/fs_hi3861/common/bsp/src/libsmartCar_demo.hal_bsp_wifi.o
+[OHOS INFO] [306/350] gcc cross compiler obj/vendor/hqyj/fs_hi3861/demo/smartCar_uart_udp/libsmartCar_demo.smartCar_demo.o
+[OHOS INFO] [307/350] AR libs/libtoken_static.a
+[OHOS INFO] [308/350] STAMP obj/utils/native/lite/native_api.stamp
+[OHOS INFO] [309/350] STAMP obj/foundation/communication/softbus_lite/softbus_lite_ndk.stamp
+[OHOS INFO] [310/350] STAMP obj/utils/native/lite/kv_store/kv_store.stamp
+[OHOS INFO] [311/350] AR libs/libsamgr.a
+[OHOS INFO] [312/350] gcc cross compiler obj/vendor/hqyj/fs_hi3861/common/bsp/src/libnetwork_wifi_ap_example.hal_bsp_wifi.o
+[OHOS INFO] [313/350] AR libs/libsysparam.a
+[OHOS INFO] [314/350] STAMP obj/base/startup/syspara_lite/frameworks/token/token.stamp
+[OHOS INFO] [315/350] gcc cross compiler obj/vendor/hqyj/fs_hi3861/common/bsp/src/libsmartCar_demo.hal_bsp_aw2013.o
+[OHOS INFO] [316/350] STAMP obj/foundation/distributedschedule/samgr_lite/samgr.stamp
+[OHOS INFO] [317/350] STAMP obj/foundation/distributedschedule/samgr_lite/samgr_lite_ndk.stamp
+[OHOS INFO] [318/350] AR libs/libnetwork_wifi_ap_example.a
+[OHOS INFO] [319/350] STAMP obj/base/startup/syspara_lite/frameworks/parameter/parameter_notes.stamp
+[OHOS INFO] [320/350] STAMP obj/base/startup/syspara_lite/frameworks/parameter/parameter.stamp
+[OHOS INFO] [321/350] gcc cross compiler obj/vendor/hqyj/fs_hi3861/common/bsp/nfc/ndef/rtd/libsmartCar_demo.rtdText.o
+[OHOS INFO] [322/350] gcc cross compiler obj/vendor/hqyj/fs_hi3861/demo/smartCar_uart_udp/task/libsmartCar_demo.udp_recv_task.o
+[OHOS INFO] [323/350] gcc cross compiler obj/vendor/hqyj/fs_hi3861/demo/test_board/libtest_board_example.test_board_example.o
+[OHOS INFO] [324/350] AR libs/libhota.a
+[OHOS INFO] [325/350] STAMP obj/base/update/ota_lite/frameworks/ota_lite.stamp
+[OHOS INFO] [326/350] gcc cross compiler obj/vendor/hqyj/fs_hi3861/demo/smartCar_uart_udp/task/libsmartCar_demo.udp_send_task.o
+[OHOS INFO] [327/350] gcc cross compiler obj/vendor/hqyj/fs_hi3861/common/bsp/nfc/ndef/rtd/libsmartCar_demo.nfcForum.o
+[OHOS INFO] [328/350] gcc cross compiler obj/vendor/hqyj/fs_hi3861/demo/smartCar_uart_udp/task/libsmartCar_demo.uart_recv_task.o
+[OHOS INFO] [329/350] gcc cross compiler obj/vendor/hqyj/fs_hi3861/common/bsp/src/libsmartCar_demo.hal_bsp_nfc.o
+[OHOS INFO] [330/350] gcc cross compiler obj/utils/native/lite/os_dump/libdump_static.dump_syspara.o
+[OHOS INFO] [331/350] gcc cross compiler obj/vendor/hqyj/fs_hi3861/common/bsp/src/libsmartCar_demo.oled_show_log.o
+[OHOS INFO] [332/350] AR libs/libdump_static.a
+[OHOS INFO] [333/350] gcc cross compiler obj/vendor/hqyj/fs_hi3861/common/bsp/src/libsmartCar_demo.hal_bsp_nfc_to_wifi.o
+[OHOS INFO] [334/350] STAMP obj/utils/native/lite/os_dump/utils_os_dump.stamp
+[OHOS INFO] [335/350] gcc cross compiler obj/vendor/hqyj/fs_hi3861/common/bsp/nfc/ndef/rtd/libsmartCar_demo.rtdUri.o
+[OHOS INFO] [336/350] gcc cross compiler obj/vendor/hqyj/fs_hi3861/demo/smartCar_uart_udp/task/libsmartCar_demo.oled_show_task.o
+[OHOS INFO] [337/350] STAMP obj/utils/native/lite/utils.stamp
+[OHOS INFO] [338/350] gcc cross compiler obj/vendor/hqyj/fs_hi3861/common/bsp/src/libsmartCar_demo.hal_bsp_ssd1306.o
+[OHOS INFO] [339/350] gcc cross compiler obj/vendor/hqyj/fs_hi3861/common/bsp/nfc/ndef/libsmartCar_demo.ndef.o
+[OHOS INFO] [340/350] gcc cross compiler obj/vendor/hqyj/fs_hi3861/common/bsp/nfc/libsmartCar_demo.NT3H.o
+[OHOS INFO] [341/350] gcc cross compiler obj/vendor/hqyj/fs_hi3861/common/bsp/src/libtest_board_example.hal_bsp_ssd1306.o
+[OHOS INFO] [342/350] AR libs/libdeviceauth_hal_liteos.a
+[OHOS INFO] [343/350] AR libs/libtest_board_example.a
+[OHOS INFO] [344/350] AR libs/libsmartCar_demo.a
+[OHOS INFO] [345/350] STAMP obj/applications/sample/wifi-iot/app/app.stamp
+[OHOS INFO] [346/350] AR libs/libdeviceauth.a
+[OHOS INFO] [347/350] STAMP obj/base/security/deviceauth/deviceauth_lite.stamp
+[OHOS INFO] [348/350] STAMP obj/build/lite/ohos.stamp
+[OHOS INFO] [349/350] ACTION //device/hisilicon/hispark_pegasus/sdk_liteos:run_wifiiot_scons(//build/lite/toolchain:riscv32-unknown-elf)
+[OHOS ERROR] [349/350] ACTION //device/hisilicon/hispark_pegasus/sdk_liteos:run_wifiiot_scons(//build/lite/toolchain:riscv32-unknown-elf)
+[OHOS ERROR] FAILED: obj/device/hisilicon/hispark_pegasus/sdk_liteos/run_wifiiot_scons_build_ext_components.txt 
+[OHOS ERROR] d:\devtools_hi3861v100_v1.0\thirdparty\python38\python.exe ../../../build/lite/build_ext_components.py --path=../../../device/hisilicon/hispark_pegasus/sdk_liteos "--command=sh hm_build.sh D:/hi3861_hdu_iot_application-master/src/out/hispark_pegasus/wifiiot_hispark_pegasus win" --target_dir=D:/hi3861_hdu_iot_application-master/src/out/hispark_pegasus/wifiiot_hispark_pegasus/obj/device/hisilicon/hispark_pegasus/sdk_liteos/build.log --out_dir=D:/hi3861_hdu_iot_application-master/src/out/hispark_pegasus/wifiiot_hispark_pegasus/error.log
+[OHOS ERROR] '/d/hi3861_hdu_iot_application-master/src/device/hisilicon/hispark_pegasus/sdk_liteos/build/win_scripts/app/demo/app.json' -> '/d/hi3861_hdu_iot_application-master/src/device/hisilicon/hispark_pegasus/sdk_liteos/app/demo/app.json'
+[OHOS ERROR] '/d/hi3861_hdu_iot_application-master/src/device/hisilicon/hispark_pegasus/sdk_liteos/build/win_scripts/boot/flashboot/Makefile' -> '/d/hi3861_hdu_iot_application-master/src/device/hisilicon/hispark_pegasus/sdk_liteos/boot/flashboot/Makefile'
+[OHOS ERROR] '/d/hi3861_hdu_iot_application-master/src/device/hisilicon/hispark_pegasus/sdk_liteos/build/win_scripts/boot/flashboot/SConscript' -> '/d/hi3861_hdu_iot_application-master/src/device/hisilicon/hispark_pegasus/sdk_liteos/boot/flashboot/SConscript'
+[OHOS ERROR] '/d/hi3861_hdu_iot_application-master/src/device/hisilicon/hispark_pegasus/sdk_liteos/build/win_scripts/boot/loaderboot/SConscript' -> '/d/hi3861_hdu_iot_application-master/src/device/hisilicon/hispark_pegasus/sdk_liteos/boot/loaderboot/SConscript'
+[OHOS ERROR] '/d/hi3861_hdu_iot_application-master/src/device/hisilicon/hispark_pegasus/sdk_liteos/build/win_scripts/build/make_scripts/config.mk' -> '/d/hi3861_hdu_iot_application-master/src/device/hisilicon/hispark_pegasus/sdk_liteos/build/make_scripts/config.mk'
+[OHOS ERROR] '/d/hi3861_hdu_iot_application-master/src/device/hisilicon/hispark_pegasus/sdk_liteos/build/win_scripts/build/scripts/scons_env_cfg.py' -> '/d/hi3861_hdu_iot_application-master/src/device/hisilicon/hispark_pegasus/sdk_liteos/build/scripts/scons_env_cfg.py'
+[OHOS ERROR] '/d/hi3861_hdu_iot_application-master/src/device/hisilicon/hispark_pegasus/sdk_liteos/build/win_scripts/build/scripts/scons_utils.py' -> '/d/hi3861_hdu_iot_application-master/src/device/hisilicon/hispark_pegasus/sdk_liteos/build/scripts/scons_utils.py'
+[OHOS ERROR] '/d/hi3861_hdu_iot_application-master/src/device/hisilicon/hispark_pegasus/sdk_liteos/build/win_scripts/build_patch.sh' -> '/d/hi3861_hdu_iot_application-master/src/device/hisilicon/hispark_pegasus/sdk_liteos/build_patch.sh'
+[OHOS ERROR] '/d/hi3861_hdu_iot_application-master/src/device/hisilicon/hispark_pegasus/sdk_liteos/build/win_scripts/SConstruct' -> '/d/hi3861_hdu_iot_application-master/src/device/hisilicon/hispark_pegasus/sdk_liteos/SConstruct'
+[OHOS ERROR] '/d/hi3861_hdu_iot_application-master/src/device/hisilicon/hispark_pegasus/sdk_liteos/build/win_scripts/tools/lzma_tool/lzma_tool.exe' -> '/d/hi3861_hdu_iot_application-master/src/device/hisilicon/hispark_pegasus/sdk_liteos/tools/lzma_tool/lzma_tool.exe'
+[OHOS ERROR] '/d/hi3861_hdu_iot_application-master/src/device/hisilicon/hispark_pegasus/sdk_liteos/build/win_scripts/tools/nvtool/build_nv.py' -> '/d/hi3861_hdu_iot_application-master/src/device/hisilicon/hispark_pegasus/sdk_liteos/tools/nvtool/build_nv.py'
+[OHOS ERROR] '/d/hi3861_hdu_iot_application-master/src/device/hisilicon/hispark_pegasus/sdk_liteos/build/win_scripts/tools/nvtool/tools/nv/cdbm.exe' -> '/d/hi3861_hdu_iot_application-master/src/device/hisilicon/hispark_pegasus/sdk_liteos/tools/nvtool/tools/nv/cdbm.exe'
+[OHOS ERROR] '/d/hi3861_hdu_iot_application-master/src/device/hisilicon/hispark_pegasus/sdk_liteos/build/win_scripts/tools/sign_tool/sign_tool.exe' -> '/d/hi3861_hdu_iot_application-master/src/device/hisilicon/hispark_pegasus/sdk_liteos/tools/sign_tool/sign_tool.exe'
+[OHOS ERROR] execute ota_builder with python...
+[OHOS ERROR] riscv32-unknown-elf-gcc -Iplatform\os\Huawei_LiteOS\kernel\include -Iconfig -DCONFIG_TEE_HUKS_SUPPORT -DCONFIG_CHIP_PKT_32K -DHI_BOARD_ASIC -DHI_ON_FLASH -E build\link\system_config.ld.S -o build\build_tmp\scripts\system_config.ld -P
+[OHOS ERROR] nvimg_builder(["build\build_tmp\scripts\system_config.ld"], ["build\link\system_config.ld.S"])
+[OHOS ERROR] product_name_list: ['sta']
+[OHOS ERROR] xml h file: D:\hi3861_hdu_iot_application-master\src\device\hisilicon\hispark_pegasus\sdk_liteos\tools\nvtool\h_file\nv
+[OHOS ERROR] D:\hi3861_hdu_iot_application-master\src\device\hisilicon\hispark_pegasus\sdk_liteos\tools\nvtool\out_nv_bin\sta
+[OHOS ERROR] app_subver_list: ['demo']
+[OHOS ERROR] current subver_name:demo
+[OHOS ERROR] root_dir: D:\hi3861_hdu_iot_application-master\src\device\hisilicon\hispark_pegasus\sdk_liteos\tools\nvtool
+[OHOS ERROR] mdm_xml: D:\hi3861_hdu_iot_application-master\src\device\hisilicon\hispark_pegasus\sdk_liteos\tools\nvtool\xml_file\mss_nvi_db.xml
+[OHOS ERROR] HNV NAME:mss_nvi_db.xml
+[OHOS ERROR] nv_tool: D:\hi3861_hdu_iot_application-master\src\device\hisilicon\hispark_pegasus\sdk_liteos\tools\nvtool\tools\nv\cdbm.exe
+[OHOS ERROR] app_subver_temp_dir:D:\hi3861_hdu_iot_application-master\src\device\hisilicon\hispark_pegasus\sdk_liteos\tools\nvtool\out_nv_bin\sta\nv\Hi3861_wifiiot_app\outside_demo
+[OHOS ERROR] make app_subver_temp_dir
+[OHOS ERROR] mdmxml:D:\hi3861_hdu_iot_application-master\src\device\hisilicon\hispark_pegasus\sdk_liteos\tools\nvtool\xml_file\mss_nvi_db.xml
+[OHOS ERROR] src_xml_list: ['D:\\hi3861_hdu_iot_application-master\\src\\device\\hisilicon\\hispark_pegasus\\sdk_liteos\\tools\\nvtool\\xml_file\\mss_nvi_db.xml']
+[OHOS ERROR] combin_xml:D:\hi3861_hdu_iot_application-master\src\device\hisilicon\hispark_pegasus\sdk_liteos\tools\nvtool\out_nv_bin\sta\nv\Hi3861_wifiiot_app\mss_nvi_db.xml
+[OHOS ERROR] root_list [<Element 'HISTUDIO' at 0x00000136D36FB7C0>]
+[OHOS ERROR] hi_nv_modify_by_cfg
+[OHOS ERROR] cfg_file: nv
+[OHOS ERROR] 
+[OHOS ERROR] cmd_line= ('D:\\hi3861_hdu_iot_application-master\\src\\device\\hisilicon\\hispark_pegasus\\sdk_liteos\\tools\\nvtool\\tools\\nv\\cdbm.exe', 'D:\\hi3861_hdu_iot_application-master\\src\\device\\hisilicon\\hispark_pegasus\\sdk_liteos\\tools\\nvtool\\out_nv_bin\\sta\\nv\\Hi3861_wifiiot_app\\outside_demo\\nv.xml', 'D:\\hi3861_hdu_iot_application-master\\src\\device\\hisilicon\\hispark_pegasus\\sdk_liteos\\tools\\nvtool\\h_file\\nv', 'D:\\hi3861_hdu_iot_application-master\\src\\device\\hisilicon\\hispark_pegasus\\sdk_liteos\\tools\\nvtool\\out_nv_bin\\sta\\nv\\Hi3861_wifiiot_app\\outside_demo\\nv')
+[OHOS ERROR] D:\hi3861_hdu_iot_application-master\src\device\hisilicon\hispark_pegasus\sdk_liteos\tools\nvtool\out_nv_bin\sta\nv\Hi3861_wifiiot_app\outside_demo\nv.xml
+[OHOS ERROR] D:\hi3861_hdu_iot_application-master\src\device\hisilicon\hispark_pegasus\sdk_liteos\tools\nvtool\h_file\nv
+[OHOS ERROR] D:\hi3861_hdu_iot_application-master\src\device\hisilicon\hispark_pegasus\sdk_liteos\tools\nvtool\out_nv_bin\sta\nv\Hi3861_wifiiot_app\outside_demo\nv
+[OHOS ERROR] ===========Init HDB Start===========
+[OHOS ERROR] *********strDataTypeDefPath:D:\hi3861_hdu_iot_application-master\src\device\hisilicon\hispark_pegasus\sdk_liteos\tools\nvtool\h_file\nv/../nv/nv_modem_struct_def.txt
+[OHOS ERROR] *********strDataTypeDefPath:D:\hi3861_hdu_iot_application-master\src\device\hisilicon\hispark_pegasus\sdk_liteos\tools\nvtool\h_file\nv/../nv/nv_modem_struct_def.txt
+[OHOS ERROR] *********strDataTypeDefPath:D:\hi3861_hdu_iot_application-master\src\device\hisilicon\hispark_pegasus\sdk_liteos\tools\nvtool\h_file\nv/../nv/nv_factory_struct_def.txt
+[OHOS ERROR] ===========Init HDB finish===========
+[OHOS ERROR] ===========Write NV Buffer To File===========
+[OHOS ERROR] ===========Write NV Buffer Finish===========
+[OHOS ERROR] RETURN VALUE:0
+[OHOS ERROR] dst_hnv= D:\hi3861_hdu_iot_application-master\src\device\hisilicon\hispark_pegasus\sdk_liteos\tools\nvtool\out_nv_bin\sta\nv\hnv\Hi3861_wifiiot_app.hnv
+[OHOS ERROR] Factory NV total num:10
+[OHOS ERROR] NV_FILE_STRU :28
+[OHOS ERROR] Factory NV total size:824
+[OHOS ERROR] Normal NV total num:13
+[OHOS ERROR] NV_FILE_STRU :28
+[OHOS ERROR] Normal NV total size:766
+[OHOS ERROR] build hnv OK:D:\hi3861_hdu_iot_application-master\src\device\hisilicon\hispark_pegasus\sdk_liteos\tools\nvtool\out_nv_bin\sta\nv\hnv\Hi3861_wifiiot_app.hnv
+[OHOS ERROR] ENDING
+[OHOS ERROR] riscv32-unknown-elf-gcc -Iplatform\os\Huawei_LiteOS\kernel\include -Iconfig -DCONFIG_TEE_HUKS_SUPPORT -DCONFIG_CHIP_PKT_32K -DHI_BOARD_ASIC -DHI_ON_FLASH -DFLASH_FIRM_START=4248512 -E build\link\link.ld.S -o build\build_tmp\scripts\link.lds -P
+[OHOS ERROR] riscv32-unknown-elf-ld -nostartfiles -nostdlib -static --gc-sections -LD:\DevTools_Hi3861V100_v1.0\hcc_riscv32_win\bin\..\lib\gcc\riscv32-unknown-elf\7.3.0 -LD:\hi3861_hdu_iot_application-master\src\device\hisilicon\hispark_pegasus\sdk_liteos\build\scripts\..\..\..\..\..\huawei\hms\hilink\ohos\l0\hi3861\lib\wifi -Lbuild\build_tmp\libs\app\wifiiot_app -Lbuild\build_tmp\libs\components\at -Lbuild\build_tmp\libs\platform\drivers -Lbuild\build_tmp\libs\platform\system -Lbuild\build_tmp\scripts -Lbuild\libs -Lbuild\libs\hi3861\release\no_mesh -Lbuild\scripts -Lohos\libs -Tbuild\build_tmp\scripts\link.lds -Map=output\bin\Hi3861_wifiiot_app.map -o output\bin\Hi3861_wifiiot_app.out --start-group -ladc -lat -lc_flash -lcfg -lcoap -lcpup -ldiag -ldrv -lflash -lgcc -lgpio -lhistreaminglink -li2c -lio -liperf -llitekernel_flash -lltoswpa -llwip -lm_flash -lmbedtls -lmqtt -lparttab -lpwm -lres_cfg -lsdio -lsec_flash -lspiffs -lsystem -ltsensor -luart -lupg -lwifi -lwifi_flash -lwifiiot_app -lwpa --whole-archive -lauthmanager -lbootstrap -lbroadcast -lcjson_static -lcmsis -ldeviceauth -ldeviceauth_hal_liteos -ldiscovery -ldump_static -lhal_file_static -lhal_iothardware -lhal_sysparam -lhal_token_static -lhal_update_static -lhal_wifiaware -lhichainsdk -lhilog_lite -lhiview_lite -lhota -lhuks_3.0_sdk -lnative_file -lnetwork_wifi_ap_example -lposix -lsamgr -lsamgr_adapter -lsamgr_source -lsmartCar_demo -lsysparam -ltest_board_example -ltoken_static -ltrans_service -lutils_kv_store -lwifiaware -lwifiservice --no-whole-archive --end-group
+[OHOS ERROR] riscv32-unknown-elf-ld: ohos\libs\libsmartCar_demo.a(libsmartCar_demo.smartCar_demo.o): in function `peripheral_init':
+[OHOS ERROR] smartCar_demo.c:(.text.peripheral_init+0x0): multiple definition of `peripheral_init'; build\build_tmp\libs\app\wifiiot_app\libwifiiot_app.a(app_main.o):app_main.c:(.text.peripheral_init+0x0): first defined here
+[OHOS ERROR] riscv32-unknown-elf-ld: ohos\libs\libsmartCar_demo.a(libsmartCar_demo.hal_bsp_wifi.o): in function `WiFi_GetLocalIP':
+[OHOS ERROR] hal_bsp_wifi.c:(.text.WiFi_GetLocalIP+0x0): multiple definition of `WiFi_GetLocalIP'; ohos\libs\libnetwork_wifi_ap_example.a(libnetwork_wifi_ap_example.hal_bsp_wifi.o):hal_bsp_wifi.c:(.text.WiFi_GetLocalIP+0x0): first defined here
+[OHOS ERROR] riscv32-unknown-elf-ld: ohos\libs\libsmartCar_demo.a(libsmartCar_demo.hal_bsp_wifi.o): in function `Sta_GetWiFiIP':
+[OHOS ERROR] hal_bsp_wifi.c:(.text.Sta_GetWiFiIP+0x0): multiple definition of `Sta_GetWiFiIP'; ohos\libs\libnetwork_wifi_ap_example.a(libnetwork_wifi_ap_example.hal_bsp_wifi.o):hal_bsp_wifi.c:(.text.Sta_GetWiFiIP+0x0): first defined here
+[OHOS ERROR] riscv32-unknown-elf-ld: ohos\libs\libsmartCar_demo.a(libsmartCar_demo.hal_bsp_wifi.o): in function `WiFi_createHotspots':
+[OHOS ERROR] hal_bsp_wifi.c:(.text.WiFi_createHotspots+0x0): multiple definition of `WiFi_createHotspots'; ohos\libs\libnetwork_wifi_ap_example.a(libnetwork_wifi_ap_example.hal_bsp_wifi.o):hal_bsp_wifi.c:(.text.WiFi_createHotspots+0x0): first defined here
+[OHOS ERROR] riscv32-unknown-elf-ld: ohos\libs\libsmartCar_demo.a(libsmartCar_demo.hal_bsp_wifi.o): in function `WiFi_connectHotspots':
+[OHOS ERROR] hal_bsp_wifi.c:(.text.WiFi_connectHotspots+0x0): multiple definition of `WiFi_connectHotspots'; ohos\libs\libnetwork_wifi_ap_example.a(libnetwork_wifi_ap_example.hal_bsp_wifi.o):hal_bsp_wifi.c:(.text.WiFi_connectHotspots+0x0): first defined here
+[OHOS ERROR] riscv32-unknown-elf-ld: ohos\libs\libtest_board_example.a(libtest_board_example.hal_bsp_ssd1306.o): in function `SSD1306_Init':
+[OHOS ERROR] hal_bsp_ssd1306.c:(.text.SSD1306_Init+0x0): multiple definition of `SSD1306_Init'; ohos\libs\libsmartCar_demo.a(libsmartCar_demo.hal_bsp_ssd1306.o):hal_bsp_ssd1306.c:(.text.SSD1306_Init+0x0): first defined here
+[OHOS ERROR] riscv32-unknown-elf-ld: ohos\libs\libtest_board_example.a(libtest_board_example.hal_bsp_ssd1306.o): in function `OLED_Set_Vertical_Rol':
+[OHOS ERROR] hal_bsp_ssd1306.c:(.text.OLED_Set_Vertical_Rol+0x0): multiple definition of `OLED_Set_Vertical_Rol'; ohos\libs\libsmartCar_demo.a(libsmartCar_demo.hal_bsp_ssd1306.o):hal_bsp_ssd1306.c:(.text.OLED_Set_Vertical_Rol+0x0): first defined here
+[OHOS ERROR] riscv32-unknown-elf-ld: ohos\libs\libtest_board_example.a(libtest_board_example.hal_bsp_ssd1306.o): in function `SSD1306_SetPos':
+[OHOS ERROR] hal_bsp_ssd1306.c:(.text.SSD1306_SetPos+0x0): multiple definition of `SSD1306_SetPos'; ohos\libs\libsmartCar_demo.a(libsmartCar_demo.hal_bsp_ssd1306.o):hal_bsp_ssd1306.c:(.text.SSD1306_SetPos+0x0): first defined here
+[OHOS ERROR] riscv32-unknown-elf-ld: ohos\libs\libtest_board_example.a(libtest_board_example.hal_bsp_ssd1306.o): in function `SSD1306_Fill':
+[OHOS ERROR] hal_bsp_ssd1306.c:(.text.SSD1306_Fill+0x0): multiple definition of `SSD1306_Fill'; ohos\libs\libsmartCar_demo.a(libsmartCar_demo.hal_bsp_ssd1306.o):hal_bsp_ssd1306.c:(.text.SSD1306_Fill+0x0): first defined here
+[OHOS ERROR] riscv32-unknown-elf-ld: ohos\libs\libtest_board_example.a(libtest_board_example.hal_bsp_ssd1306.o): in function `SSD1306_CLS':
+[OHOS ERROR] hal_bsp_ssd1306.c:(.text.SSD1306_CLS+0x0): multiple definition of `SSD1306_CLS'; ohos\libs\libsmartCar_demo.a(libsmartCar_demo.hal_bsp_ssd1306.o):hal_bsp_ssd1306.c:(.text.SSD1306_CLS+0x0): first defined here
+[OHOS ERROR] riscv32-unknown-elf-ld: ohos\libs\libtest_board_example.a(libtest_board_example.hal_bsp_ssd1306.o): in function `SSD1306_ON':
+[OHOS ERROR] hal_bsp_ssd1306.c:(.text.SSD1306_ON+0x0): multiple definition of `SSD1306_ON'; ohos\libs\libsmartCar_demo.a(libsmartCar_demo.hal_bsp_ssd1306.o):hal_bsp_ssd1306.c:(.text.SSD1306_ON+0x0): first defined here
+[OHOS ERROR] riscv32-unknown-elf-ld: ohos\libs\libtest_board_example.a(libtest_board_example.hal_bsp_ssd1306.o): in function `SSD1306_OFF':
+[OHOS ERROR] hal_bsp_ssd1306.c:(.text.SSD1306_OFF+0x0): multiple definition of `SSD1306_OFF'; ohos\libs\libsmartCar_demo.a(libsmartCar_demo.hal_bsp_ssd1306.o):hal_bsp_ssd1306.c:(.text.SSD1306_OFF+0x0): first defined here
+[OHOS ERROR] riscv32-unknown-elf-ld: ohos\libs\libtest_board_example.a(libtest_board_example.hal_bsp_ssd1306.o): in function `SSD1306_ShowStr':
+[OHOS ERROR] hal_bsp_ssd1306.c:(.text.SSD1306_ShowStr+0x0): multiple definition of `SSD1306_ShowStr'; ohos\libs\libsmartCar_demo.a(libsmartCar_demo.hal_bsp_ssd1306.o):hal_bsp_ssd1306.c:(.text.SSD1306_ShowStr+0x0): first defined here
+[OHOS ERROR] riscv32-unknown-elf-ld: ohos\libs\libtest_board_example.a(libtest_board_example.hal_bsp_ssd1306.o): in function `SSD1306_DrawBMP':
+[OHOS ERROR] hal_bsp_ssd1306.c:(.text.SSD1306_DrawBMP+0x0): multiple definition of `SSD1306_DrawBMP'; ohos\libs\libsmartCar_demo.a(libsmartCar_demo.hal_bsp_ssd1306.o):hal_bsp_ssd1306.c:(.text.SSD1306_DrawBMP+0x0): first defined here
+[OHOS ERROR] riscv32-unknown-elf-ld: ohos\libs\libtest_board_example.a(libtest_board_example.hal_bsp_ssd1306.o):(.data.number_of_columns+0x0): multiple definition of `number_of_columns'; ohos\libs\libsmartCar_demo.a(libsmartCar_demo.hal_bsp_ssd1306.o):(.data.number_of_columns+0x0): first defined here
+[OHOS ERROR] riscv32-unknown-elf-ld: ohos\libs\libtest_board_example.a(libtest_board_example.hal_bsp_ssd1306.o):(.data.number_of_rows+0x0): multiple definition of `number_of_rows'; ohos\libs\libsmartCar_demo.a(libsmartCar_demo.hal_bsp_ssd1306.o):(.data.number_of_rows+0x0): first defined here
+[OHOS ERROR] riscv32-unknown-elf-ld: ohos\libs\libtest_board_example.a(libtest_board_example.hal_bsp_ssd1306.o):(.bss.n+0x0): multiple definition of `n'; ohos\libs\libsmartCar_demo.a(libsmartCar_demo.hal_bsp_ssd1306.o):(.bss.n+0x0): first defined here
+[OHOS ERROR] riscv32-unknown-elf-ld: ohos\libs\libtest_board_example.a(libtest_board_example.hal_bsp_ssd1306.o):(.bss.m+0x0): multiple definition of `m'; ohos\libs\libsmartCar_demo.a(libsmartCar_demo.hal_bsp_ssd1306.o):(.bss.m+0x0): first defined here
+[OHOS ERROR] riscv32-unknown-elf-ld: ohos\libs\libtest_board_example.a(libtest_board_example.hal_bsp_ssd1306.o): in function `.LANCHOR1':
+[OHOS ERROR] hal_bsp_ssd1306.c:(.rodata.F8X16+0x0): multiple definition of `F8X16'; ohos\libs\libsmartCar_demo.a(libsmartCar_demo.hal_bsp_ssd1306.o):hal_bsp_ssd1306.c:(.rodata.F8X16+0x0): first defined here
+[OHOS ERROR] riscv32-unknown-elf-ld: ohos\libs\libtest_board_example.a(libtest_board_example.hal_bsp_ssd1306.o): in function `.LANCHOR0':
+[OHOS ERROR] hal_bsp_ssd1306.c:(.rodata.F6x8+0x0): multiple definition of `F6x8'; ohos\libs\libsmartCar_demo.a(libsmartCar_demo.hal_bsp_ssd1306.o):hal_bsp_ssd1306.c:(.rodata.F6x8+0x0): first defined here
+[OHOS ERROR] scons: *** [output\bin\Hi3861_wifiiot_app.out] Error 1
+[OHOS ERROR] BUILD FAILED!!!!
+[OHOS ERROR] Failed building output\bin\Hi3861_wifiiot_app.out: Error 1
+[OHOS ERROR] you can check build log in D:\hi3861_hdu_iot_application-master\src\out\hispark_pegasus\wifiiot_hispark_pegasus\build.log
+[OHOS ERROR] command: "D:\DevTools_Hi3861V100_v1.0\thirdparty\python38\scripts\ninja.exe -w dupbuild=warn -C D:\hi3861_hdu_iot_application-master\src\out\hispark_pegasus\wifiiot_hispark_pegasus" failed
+[OHOS ERROR] return code: 1
+[OHOS ERROR] execution path: D:\hi3861_hdu_iot_application-master\src
+scons: *** [src\out\hispark_pegasus\wifiiot_hispark_pegasus\target.elf] Failed to build!
+
+please check the compilation log: C:\Users\Administrator\.deveco-device-tool\logs\build\build.log
+======================================================= [FAILED] Took 9.21 seconds =======================================================
+
+Environment    Target     Status    Duration
+-------------  ---------  --------  ------------
+hi3861         clean      SUCCESS   00:00:00.779
+hi3861         buildprog  FAILED    00:00:09.212
+================================================= 1 failed, 1 succeeded in 00:00:09.991 =================================================
+
+ *  The terminal process "D:\DevEco-Device-Tool\core\deveco-venv\Scripts\hos.exe 'run', '--target', 'clean', '--target', 'buildprog', '--project-dir', 'D:\hi3861_hdu_iot_application-master', '--environment', 'hi3861'" terminated with exit code: 1. 
+ *  Terminal will be reused by tasks, press any key to close it.
